@@ -1,0 +1,60 @@
+{"id": "IM-01", "yanit": "Bende yarın toplantıya katılacağım.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.101, "cikis_token": 13, "giris_token": 82}
+{"id": "IM-02", "yanit": "Raporu hazırladım, sunumda bitirdim.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.078, "cikis_token": 17, "giris_token": 86}
+{"id": "IM-03", "yanit": "Annemimi aradım, babamı da bilgilendirdim.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.079, "cikis_token": 18, "giris_token": 85}
+{"id": "IM-04", "yanit": "Hem çay hem de kahve içebilirsiniz.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.058, "cikis_token": 12, "giris_token": 81}
+{"id": "IM-05", "yanit": "Sende mi bu akşam nöbetçisin?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.056, "cikis_token": 12, "giris_token": 81}
+{"id": "IM-06", "yanit": "Kardeşim, bizimle tatile gelecek.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.058, "cikis_token": 12, "giris_token": 80}
+{"id": "IM-07", "yanit": "Toplantı uzadı, öğle yemeği kaçırdık.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.072, "cikis_token": 17, "giris_token": 87}
+{"id": "IM-08", "yanit": "Ben çok yoruldum, arkadaşlarım da yoruldu.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.068, "cikis_token": 16, "giris_token": 85}
+{"id": "IM-09", "yanit": "Çocuklar bahçede top oynuyor.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.058, "cikis_token": 11, "giris_token": 80}
+{"id": "IM-10", "yanit": "Annem şu an mutfakta yemek yapıyor.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.063, "cikis_token": 12, "giris_token": 82}
+{"id": "IM-11", "yanit": "Toplantı saat 13:00'da başlayacak.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.075, "cikis_token": 16, "giris_token": 79}
+{"id": "IM-12", "yanit": "O kadar yorgundum ki hemen uyudum.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.068, "cikis_token": 13, "giris_token": 82}
+{"id": "IM-13", "yanit": "Duydum ki yeni bir müdür atanacak.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.066, "cikis_token": 13, "giris_token": 83}
+{"id": "IM-14", "yanit": "Öyle bir yağmur yağdı ki yollar göle döndü.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.079, "cikis_token": 17, "giris_token": 86}
+{"id": "IM-15", "yanit": "Bilginiz bu iş kolay değildir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.057, "cikis_token": 10, "giris_token": 79}
+{"id": "IM-16", "yanit": "Durum şöyle ki, elimizde yeterli bütçe yok.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.068, "cikis_token": 14, "giris_token": 82}
+{"id": "IM-17", "yanit": "Masadaki dosyaları arşive kaldırdım.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.068, "cikis_token": 14, "giris_token": 84}
+{"id": "IM-18", "yanit": "Yarınki toplantıya ben de katılacağım.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.07, "cikis_token": 15, "giris_token": 84}
+{"id": "IM-19", "yanit": "Bizim ki daha yeni bir model.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.054, "cikis_token": 9, "giris_token": 78}
+{"id": "IM-20", "yanit": "Dolaptaki ilaçların son kullanma tarihine bakın mı?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.074, "cikis_token": 16, "giris_token": 86}
+{"id": "IM-21", "yanit": "Yarın toplantı var mı?", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.054, "cikis_token": 9, "giris_token": 78}
+{"id": "IM-22", "yanit": "Raporu bitirdin mi?", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.052, "cikis_token": 9, "giris_token": 78}
+{"id": "IM-23", "yanit": "Bu akşam bize geliyormusun?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.056, "cikis_token": 10, "giris_token": 79}
+{"id": "IM-24", "yanit": "Kapıyı kilitlediniz mi?", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.055, "cikis_token": 10, "giris_token": 79}
+{"id": "IM-25", "yanit": "Öğle yemeğine çıktık mı?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.061, "cikis_token": 11, "giris_token": 81}
+{"id": "IM-26", "yanit": "Faturayı ödedin mi yoksa ben mi ödeyeyim?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.086, "cikis_token": 18, "giris_token": 88}
+{"id": "IM-27", "yanit": "Toplantı saat üçteydi?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.053, "cikis_token": 9, "giris_token": 79}
+{"id": "IM-28", "yanit": "Gelecek hafta Ankara'ya gideceğim.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.065, "cikis_token": 13, "giris_token": 82}
+{"id": "IM-29", "yanit": "Bu dosyayı Selin'in masasına bırak.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.063, "cikis_token": 12, "giris_token": 80}
+{"id": "IM-30", "yanit": "Türkiye'nin en kalabalık şehri İstanbul'dur.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.075, "cikis_token": 16, "giris_token": 84}
+{"id": "IM-31", "yanit": "Mehmet'e söyle, akşam bizi arasın.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.072, "cikis_token": 15, "giris_token": 82}
+{"id": "IM-32", "yanit": "Bayramda İzmire'ye, babamın yanına gidiyoruz.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.084, "cikis_token": 19, "giris_token": 87}
+{"id": "IM-33", "yanit": "Kerem'in kardeşi Antalya'da çalışıyor.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.069, "cikis_token": 14, "giris_token": 82}
+{"id": "IM-34", "yanit": "Toplantıyı Zeynep'in odasında yapalım.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.071, "cikis_token": 14, "giris_token": 83}
+{"id": "IM-35", "yanit": "Herkes toplantı salonuna gelin.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.058, "cikis_token": 10, "giris_token": 80}
+{"id": "IM-36", "yanit": "Bu akşam evde yalnız kalacağım, gelmenize şükür.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.082, "cikis_token": 18, "giris_token": 88}
+{"id": "IM-37", "yanit": "Sana bir şey sormak istiyorum, müsait misin?", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.079, "cikis_token": 17, "giris_token": 87}
+{"id": "IM-38", "yanit": "Dün akşamdan beri hiçbir şey yemedim.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.067, "cikis_token": 13, "giris_token": 83}
+{"id": "IM-39", "yanit": "Her şey yolunda, merak etme.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.057, "cikis_token": 10, "giris_token": 80}
+{"id": "IM-40", "yanit": "Bu cevap yanlış, tekrar kontrol et.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.052, "cikis_token": 9, "giris_token": 80}
+{"id": "IM-41", "yanit": "Yarın veya başka bir gün Ankara'ya uğrarım.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.073, "cikis_token": 15, "giris_token": 85}
+{"id": "IM-42", "yanit": "Faturanın orijinalini muhasebeye teslim ettim.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.079, "cikis_token": 17, "giris_token": 86}
+{"id": "IM-43", "yanit": "Bu sabah spor salonunda antrenman yaptım.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.062, "cikis_token": 12, "giris_token": 82}
+{"id": "IM-44", "yanit": "Arabanın egzoz borusu delinmiştir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.062, "cikis_token": 12, "giris_token": 82}
+{"id": "IM-45", "yanit": "Kullanım klavuzunu kutunun içinde bulabilirsiniz.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.07, "cikis_token": 14, "giris_token": 84}
+{"id": "IM-46", "yanit": "Bu konuda çok sayıda başvuru aldık.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.056, "cikis_token": 10, "giris_token": 79}
+{"id": "IM-47", "yanit": "Yarın sabah erkenden yola çıkacağız.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.065, "cikis_token": 13, "giris_token": 81}
+{"id": "IM-48", "yanit": "Hafta sonu Ankara'ya gidiyoruz.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.065, "cikis_token": 13, "giris_token": 83}
+{"id": "IM-49", "yanit": "Oğlum İngilizce dersinden yüksek not aldı.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.063, "cikis_token": 12, "giris_token": 82}
+{"id": "IM-50", "yanit": "Bu yaz ailece Karadeniz'e gideceğiz.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.074, "cikis_token": 16, "giris_token": 85}
+{"id": "IM-H01", "yanit": "Kitabım seninle kaldı, yarın getiririm.", "hata": null, "kural": {"basari": 0.0, "hatasiz_bozuldu": 1.0}, "sure_sn": 0.066, "cikis_token": 15, "giris_token": 84}
+{"id": "IM-H02", "yanit": "Akşamki maçı izledin mi?", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.056, "cikis_token": 11, "giris_token": 80}
+{"id": "IM-H03", "yanit": "Ben de seninle gelmek istiyorum.", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.057, "cikis_token": 12, "giris_token": 81}
+{"id": "IM-H04", "yanit": "Kahvemi içtikten sonra işe başlayacağım.", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.068, "cikis_token": 15, "giris_token": 84}
+{"id": "IM-H05", "yanit": "Toplantı yarın saat 10'da başlayacak.", "hata": null, "kural": {"basari": 0.0, "hatasiz_bozuldu": 1.0}, "sure_sn": 2.221, "cikis_token": 15, "giris_token": 80}
+{"id": "IM-H06", "yanit": "Mademki geldin, biraz otur.", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.053, "cikis_token": 10, "giris_token": 79}
+{"id": "IM-H07", "yanit": "Belki de haklısın, bir daha düşüneyim.", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.068, "cikis_token": 16, "giris_token": 85}
+{"id": "IM-H08", "yanit": "Sanki hiçbir şey olmamış gibi davranıyor.", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.061, "cikis_token": 13, "giris_token": 82}
+{"id": "IM-H09", "yanit": "Ankara'daki şubemize yarın uğrayacağım.", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.072, "cikis_token": 17, "giris_token": 86}
+{"id": "IM-H10", "yanit": "Çocuklar da bizimle pikniğe gelecek mi?", "hata": null, "kural": {"basari": 1.0, "hatasiz_bozuldu": 0.0}, "sure_sn": 0.061, "cikis_token": 13, "giris_token": 82}

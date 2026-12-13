@@ -1,0 +1,40 @@
+{"id": "TK-01-ofis", "girdi": "Yarin ogleden sonra ofise ugrayacagim, dosyayi masana birakirim.", "hedef": "Yarın öğleden sonra ofise uğrayacağım, dosyayı masana bırakırım.", "buyuk_harf": false}
+{"id": "TK-02-toplanti", "girdi": "Toplanti cok uzun surdu, acikcasi biraz sikildim.", "hedef": "Toplantı çok uzun sürdü, açıkçası biraz sıkıldım.", "buyuk_harf": false}
+{"id": "TK-03-ekmek", "girdi": "Aksam eve donerken firindan iki ekmek alir misin?", "hedef": "Akşam eve dönerken fırından iki ekmek alır mısın?", "buyuk_harf": false}
+{"id": "TK-04-yemek", "girdi": "Cocuklar okuldan geldiginde yemekleri isitip masaya koyar misin?", "hedef": "Çocuklar okuldan geldiğinde yemekleri ısıtıp masaya koyar mısın?", "buyuk_harf": false}
+{"id": "TK-05-servis", "girdi": "Sofore soyledim, servis bugun on dakika gec gelecekmis.", "hedef": "Şoföre söyledim, servis bugün on dakika geç gelecekmiş.", "buyuk_harf": false}
+{"id": "TK-06-rapor", "girdi": "Mudurumuz raporun cuma gunune kadar bitmesini istiyor.", "hedef": "Müdürümüz raporun cuma gününe kadar bitmesini istiyor.", "buyuk_harf": false}
+{"id": "TK-07-izin", "girdi": "Sirketin yillik izin formunu doldurup insan kaynaklarina gonderdim.", "hedef": "Şirketin yıllık izin formunu doldurup insan kaynaklarına gönderdim.", "buyuk_harf": false}
+{"id": "TK-08-kargo", "girdi": "Kargonuz subemize ulasmistir, uc gun icinde teslim alabilirsiniz.", "hedef": "Kargonuz şubemize ulaşmıştır, üç gün içinde teslim alabilirsiniz.", "buyuk_harf": false}
+{"id": "TK-09-mont", "girdi": "Bugun hava cok soguk, kalin bir mont giymeyi unutma.", "hedef": "Bugün hava çok soğuk, kalın bir mont giymeyi unutma.", "buyuk_harf": false}
+{"id": "TK-10-pasta", "girdi": "Annemin dogum gunu icin pasta siparisi verdim, saat yedide hazir olacak.", "hedef": "Annemin doğum günü için pasta siparişi verdim, saat yedide hazır olacak.", "buyuk_harf": false}
+{"id": "TK-11-bilgisayar", "girdi": "Bilgisayarim yine dondu, bilgi islemden birini cagirabilir misin?", "hedef": "Bilgisayarım yine dondu, bilgi işlemden birini çağırabilir misin?", "buyuk_harf": false}
+{"id": "TK-12-kira", "girdi": "Ogle arasinda bankaya gidip kira odemesini yapacagim.", "hedef": "Öğle arasında bankaya gidip kira ödemesini yapacağım.", "buyuk_harf": false}
+{"id": "TK-13-hasta", "girdi": "Kizim ateslendi, bugun ise gelemeyecegim, kusura bakmayin.", "hedef": "Kızım ateşlendi, bugün işe gelemeyeceğim, kusura bakmayın.", "buyuk_harf": false}
+{"id": "TK-14-asansor", "girdi": "Asansor bozuk oldugu icin merdivenlerden cikmak zorunda kaldik.", "hedef": "Asansör bozuk olduğu için merdivenlerden çıkmak zorunda kaldık.", "buyuk_harf": false}
+{"id": "TK-15-erteleme", "girdi": "Gorusmeyi persembe sabahina ertelersek daha uygun olur.", "hedef": "Görüşmeyi perşembe sabahına ertelersek daha uygun olur.", "buyuk_harf": false}
+{"id": "TK-16-fatura", "girdi": "Fatura odemesi gecikmis, odemeyi bugun yaparsaniz gecikme faizi islemez.", "hedef": "Fatura ödemesi gecikmiş, ödemeyi bugün yaparsanız gecikme faizi işlemez.", "buyuk_harf": false}
+{"id": "TK-17-bogaz", "girdi": "Usuttum galiba, bogazim agriyor ve sesim kisildi.", "hedef": "Üşüttüm galiba, boğazım ağrıyor ve sesim kısıldı.", "buyuk_harf": false}
+{"id": "TK-18-komsu", "girdi": "Komsumuz tatile cikti, ciceklerini sulamamizi rica etti.", "hedef": "Komşumuz tatile çıktı, çiçeklerini sulamamızı rica etti.", "buyuk_harf": false}
+{"id": "TK-19-projeksiyon", "girdi": "Toplanti odasindaki projeksiyon cihazi calismiyor, teknik servise haber verdim.", "hedef": "Toplantı odasındaki projeksiyon cihazı çalışmıyor, teknik servise haber verdim.", "buyuk_harf": false}
+{"id": "TK-20-mac", "girdi": "Dun aksamki maci izledin mi? Son dakikada gol attilar.", "hedef": "Dün akşamki maçı izledin mi? Son dakikada gol attılar.", "buyuk_harf": false}
+{"id": "TK-21-araba", "girdi": "Arabayi yikatmaya goturdum, ogleden sonra teslim alacagim.", "hedef": "Arabayı yıkatmaya götürdüm, öğleden sonra teslim alacağım.", "buyuk_harf": false}
+{"id": "TK-22-randevu", "girdi": "Doktor randevusu icin hastaneyi aradim ama hat surekli mesgul cikti.", "hedef": "Doktor randevusu için hastaneyi aradım ama hat sürekli meşgul çıktı.", "buyuk_harf": false}
+{"id": "TK-23-cay", "girdi": "Cay demlendi, gelip bir bardak icmek ister misin?", "hedef": "Çay demlendi, gelip bir bardak içmek ister misin?", "buyuk_harf": false}
+{"id": "TK-24-sinav", "girdi": "Sinav sonuclari aciklandi, oglum matematikten tam puan almis.", "hedef": "Sınav sonuçları açıklandı, oğlum matematikten tam puan almış.", "buyuk_harf": false}
+{"id": "TK-25-lastik", "girdi": "Kis lastiklerini taktirmadan yola cikmayalim, yollar buz tutmus.", "hedef": "Kış lastiklerini taktırmadan yola çıkmayalım, yollar buz tutmuş.", "buyuk_harf": false}
+{"id": "TK-26-sifre", "girdi": "Sifremi unuttum, sifirlama baglantisi e-postama gelmedi.", "hedef": "Şifremi unuttum, sıfırlama bağlantısı e-postama gelmedi.", "buyuk_harf": false}
+{"id": "TK-27-puantaj", "girdi": "Bu ayin puantajini duzenleyip muhasebeye iletir misiniz?", "hedef": "Bu ayın puantajını düzenleyip muhasebeye iletir misiniz?", "buyuk_harf": false}
+{"id": "TK-28-gozluk", "girdi": "Gozlugumu toplanti salonunda unutmusum, goren olursa bana haber versin.", "hedef": "Gözlüğümü toplantı salonunda unutmuşum, gören olursa bana haber versin.", "buyuk_harf": false}
+{"id": "TK-29-ilik", "girdi": "Ilik suyla yikayinca leke cikti, gomlek artik tertemiz.", "hedef": "Ilık suyla yıkayınca leke çıktı, gömlek artık tertemiz.", "buyuk_harf": true}
+{"id": "TK-30-kuslar", "girdi": "Kuslar balkona yuva yapmis, yavrulari her sabah otuyor.", "hedef": "Kuşlar balkona yuva yapmış, yavruları her sabah ötüyor.", "buyuk_harf": false}
+{"id": "TK-31-ogretmen", "girdi": "Ogretmenle gorustum, odevlerini zamaninda teslim etmesi gerekiyormus.", "hedef": "Öğretmenle görüştüm, ödevlerini zamanında teslim etmesi gerekiyormuş.", "buyuk_harf": false}
+{"id": "TK-32-piknik", "girdi": "Hafta sonu piknige gidiyoruz, sen de gelmek ister misin?", "hedef": "Hafta sonu pikniğe gidiyoruz, sen de gelmek ister misin?", "buyuk_harf": false}
+{"id": "TK-33-musluk", "girdi": "Mutfaktaki musluk damlatiyor, tesisatciyi cagirmamiz lazim.", "hedef": "Mutfaktaki musluk damlatıyor, tesisatçıyı çağırmamız lazım.", "buyuk_harf": false}
+{"id": "TK-34-dilekce", "girdi": "Pazartesi gunu ilce mudurlugune gidip dilekceyi teslim edecegim.", "hedef": "Pazartesi günü ilçe müdürlüğüne gidip dilekçeyi teslim edeceğim.", "buyuk_harf": false}
+{"id": "TK-35-saglik", "girdi": "Saglik raporunu personel subesine biraktim, onaylaninca size donecekler.", "hedef": "Sağlık raporunu personel şubesine bıraktım, onaylanınca size dönecekler.", "buyuk_harf": false}
+{"id": "TK-36-buyuk-sube", "girdi": "ISTANBUL'DAKI IKI SUBEYE YENI CALISANLAR ATANDI.", "hedef": "İSTANBUL'DAKİ İKİ ŞUBEYE YENİ ÇALIŞANLAR ATANDI.", "buyuk_harf": true}
+{"id": "TK-37-buyuk-islak", "girdi": "DIKKAT: ISLAK ZEMIN, KAYMA TEHLIKESI!", "hedef": "DİKKAT: ISLAK ZEMİN, KAYMA TEHLİKESİ!", "buyuk_harf": true}
+{"id": "TK-38-izmir", "girdi": "Toplanti Izmir'deki bolge mudurlugunde yapilacak.", "hedef": "Toplantı İzmir'deki bölge müdürlüğünde yapılacak.", "buyuk_harf": true}
+{"id": "TK-39-buyuk-ogle", "girdi": "OGLE ARASI 12.30 ILE 13.30 ARASINDADIR.", "hedef": "ÖĞLE ARASI 12.30 İLE 13.30 ARASINDADIR.", "buyuk_harf": true}
+{"id": "TK-40-igdir", "girdi": "Igdir'dan gelen misafirler icin otelde iki oda ayirttim.", "hedef": "Iğdır'dan gelen misafirler için otelde iki oda ayırttım.", "buyuk_harf": true}

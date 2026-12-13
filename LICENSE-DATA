@@ -1,0 +1,19 @@
+Veri ve sonuçlar lisansı / Data and results licence
+
+Bu depodaki kendi ürettiğimiz veri dosyaları (sentetik gündelik iş verisi, kurgusal kültür ve sosyal medya
+cümleleri, mevzuat soruları) ve model çıktıları ile puan dosyaları (testler/*/veri, testler/*/sonuclar)
+Creative Commons Atıf 4.0 Uluslararası (CC BY 4.0) lisansıyla paylaşılır:
+https://creativecommons.org/licenses/by/4.0/deed.tr
+
+Kaynak gösterirken: "bilge-testleri (BİLGE model testleri), CC BY 4.0".
+
+İstisnalar:
+- Kanun metinleri (testler/01-mevzuat-zaman/veri/5237, 657 ve testler/03-gidis-donus/veri/maddeler.json)
+  mevzuat.gov.tr'de yayımlanan metinlerdir; 5846 sayılı FSEK md. 31 gereği kanun metinleri eser korumasından
+  yararlanmaz. Bu metinler için ek bir kısıtlama getirilmez.
+- Üçüncü taraf veri setleri (EA-MT, BILGEM 1375 alt kümesi, TurkishMMLU, Belebele, atasözü seti, Osmanlıca kelime
+  listesi) bu depoda yer almaz; her biri kendi lisansına tabidir. İndirme yönergeleri ilgili testin veri/INDIR.md
+  dosyasındadır. Sonuç dosyalarındaki model çıktıları bu veri setlerindeki cümlelerin çevirileridir.
+- Model çıktıları, ilgili modelin ve sağlayıcının kullanım koşullarına da tabi olabilir.
+
+Kod MIT lisanslıdır (LICENSE).

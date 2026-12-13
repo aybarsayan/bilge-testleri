@@ -1,0 +1,67 @@
+# Model kayıtları (ortak/llm.py okur). Bir modeli değiştirmek = base_url + model değiştirmek.
+# Yerel modeller llama.cpp sunucusunda koşar (bkz. sunucu/); sunucu modele "bilge" takma adını verir, bu yüzden
+# yerel kayıtların hepsinde model: bilge yazar. Aynı anda tek büyük model açıktır; hangi GGUF'un açık olduğu
+# kayıt adından anlaşılır (README'deki nicemleme tablosu). Yerel adresi topluca değiştirmek için: MODEL_URL=...
+# API kayıtları OpenRouter üzerinden; anahtar .env içindeki OPENROUTER_API_KEY.
+#   json_destek: false → response_format gönderilmez (biçim istemle istenir)
+#   ekstra_govde       → isteğe eklenen alanlar (düşünmeyi kapatma, sağlayıcı nicemleme filtresi vb.)
+
+modeller:
+  # ---------------- Soru üretici (mevzuat testi; test edilen modellerden biri değil) ----------------
+  # Soru cümlelerini kuran bulut model. Doğru cevaplar veriden gelir; model yalnız cümleyi kurar.
+  - ad: uretici
+    sinif: uretici
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model: SAGLAYICI/MODEL-ADI   # kendi seçtiğiniz büyük bir bulut modeli
+    ucretli: true
+    rpm: 18
+    ekstra_govde: {usage: {include: true}}
+
+  # ---------------- 27B sınıfı, yerel (llama.cpp, RTX 24 GB) ----------------
+  # BİLGE çeviri modeli (Gemma 3 27B tabanlı). Q4_K_M: Hugging Face ağırlıklarından llama.cpp convert + quantize.
+  - {ad: bilge-ceviri-27b,    sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true}
+  - {ad: bilge-ceviri-27b-q8, sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true}
+  # BİLGE'nin tabanı Gemma 3 27B-it (ggml-org GGUF), aynı nicemleme
+  - {ad: gemma3-27b-q4,       sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true}
+  - {ad: gemma3-27b-q8,       sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true}
+  - {ad: translategemma-27b-q8, sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true}
+  # Qwen şablonu varsayılan olarak "düşünür": chat_template_kwargs ile kapatılır.
+  - {ad: qwen3.5-27b-q4,      sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true, ekstra_govde: {chat_template_kwargs: {enable_thinking: false}}}
+  # Qwen3.8 27B: unsloth "UD-Q4_K_M" (dinamik Q4), düz Q4_K_M değil
+  - {ad: qwen3.8-27b-q4,      sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true, ekstra_govde: {chat_template_kwargs: {enable_thinking: false}}}
+  - {ad: qwen3.5-35b-a3b-q4,  sinif: buyuk, base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true, ekstra_govde: {chat_template_kwargs: {enable_thinking: false}}}
+
+  # ---------------- Küçük / orta sınıf, yerel ----------------
+  - {ad: qwen3.5-2b-q4,   sinif: kucuk, base_url: "http://localhost:8083/v1", model: bilge, json_destek: false, yerel: true, ekstra_govde: {chat_template_kwargs: {enable_thinking: false}}}
+  - {ad: qwen3.5-9b-q4,   sinif: orta,  base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true, ekstra_govde: {chat_template_kwargs: {enable_thinking: false}}}
+  - {ad: qwen3.5-9b-bf16, sinif: orta,  base_url: "http://localhost:8082/v1", model: bilge, json_destek: false, yerel: true, ekstra_govde: {chat_template_kwargs: {enable_thinking: false}}}
+  # Kumru 2B: transformers + bitsandbytes NF4 (sunucu/sunucu.py). llama.cpp'ye çevrilemedi: ön-tokenleştirici
+  # düzenli ifadesi llama.cpp'de birebir taklit edilemiyor. NF4, Q4_K_M ile birebir aynı değildir.
+  - {ad: kumru-2b-tf, sinif: kucuk, turkce: true, base_url: "http://localhost:8084/v1", model: bilge, json_destek: false, yerel: true, zaman_asimi: 300}
+
+  # ---------------- 27B sınıfı, API (OpenRouter, yalnız fp8 sağlayıcılar, düşünme kapalı) ----------------
+  - ad: qwen3.5-27b-fp8
+    sinif: buyuk
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model: qwen/qwen3.5-27b
+    ucretli: true
+    json_destek: false
+    ekstra_govde: {usage: {include: true}, reasoning: {enabled: false}, provider: {quantizations: [fp8], require_parameters: true}}
+  - ad: qwen3.8-27b-fp8
+    sinif: buyuk
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model: qwen/qwen3.8-27b
+    ucretli: true
+    json_destek: false
+    ekstra_govde: {usage: {include: true}, reasoning: {enabled: false}, provider: {quantizations: [fp8], require_parameters: true}}
+  - ad: qwen3.5-35b-a3b-fp8
+    sinif: buyuk
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    model: qwen/qwen3.5-35b-a3b
+    ucretli: true
+    json_destek: false
+    ekstra_govde: {usage: {include: true}, reasoning: {enabled: false}, provider: {quantizations: [fp8], require_parameters: true}}

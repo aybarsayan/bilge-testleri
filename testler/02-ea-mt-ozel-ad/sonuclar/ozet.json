@@ -1,0 +1,292 @@
+{
+ "bilge-ceviri-27b-q4": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 599,
+   "yuzde": 43.56
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 573,
+   "yuzde": 41.67
+  },
+  "tam_test": {
+   "n": 4473,
+   "dogru": 2047,
+   "yuzde": 45.76
+  },
+  "alt_disi": {
+   "n": 3098,
+   "dogru": 1448,
+   "yuzde": 46.74
+  },
+  "tur_alt": {
+   "Artwork": 42.5,
+   "Book": 51.1,
+   "Place of worship": 56.3,
+   "Person": 34.3,
+   "Movie": 31.2,
+   "TV series": 23.5,
+   "Fictional entity": 61.0,
+   "Food": 60.3,
+   "Landmark": 62.3,
+   "Musical work": 47.9
+  }
+ },
+ "bilge-ceviri-27b-q8": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 594,
+   "yuzde": 43.2
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 569,
+   "yuzde": 41.38
+  },
+  "tam_test": {
+   "n": 1375,
+   "dogru": 594,
+   "yuzde": 43.2
+  },
+  "alt_disi": null,
+  "tur_alt": {
+   "Artwork": 42.5,
+   "Book": 52.4,
+   "Place of worship": 53.2,
+   "Person": 32.4,
+   "Movie": 33.5,
+   "TV series": 26.5,
+   "Fictional entity": 60.0,
+   "Food": 55.1,
+   "Landmark": 58.0,
+   "Musical work": 50.0
+  }
+ },
+ "gemini-3.8-flash": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 783,
+   "yuzde": 56.95
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 755,
+   "yuzde": 54.91
+  },
+  "tam_test": {
+   "n": 1375,
+   "dogru": 783,
+   "yuzde": 56.95
+  },
+  "alt_disi": null,
+  "tur_alt": {
+   "Artwork": 62.6,
+   "Book": 69.6,
+   "Place of worship": 66.2,
+   "Person": 48.1,
+   "Movie": 48.3,
+   "TV series": 33.1,
+   "Fictional entity": 71.0,
+   "Food": 60.3,
+   "Landmark": 65.2,
+   "Musical work": 52.1
+  }
+ },
+ "gemma3-27b-q4": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 453,
+   "yuzde": 32.95
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 429,
+   "yuzde": 31.2
+  },
+  "tam_test": {
+   "n": 4473,
+   "dogru": 1694,
+   "yuzde": 37.87
+  },
+  "alt_disi": {
+   "n": 3098,
+   "dogru": 1241,
+   "yuzde": 40.06
+  },
+  "tur_alt": {
+   "Artwork": 29.6,
+   "Book": 27.8,
+   "Place of worship": 46.8,
+   "Person": 22.4,
+   "Movie": 20.5,
+   "TV series": 18.4,
+   "Fictional entity": 47.0,
+   "Food": 53.8,
+   "Landmark": 49.3,
+   "Musical work": 39.6
+  }
+ },
+ "gpt-6.2-sol": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 731,
+   "yuzde": 53.16
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 709,
+   "yuzde": 51.56
+  },
+  "tam_test": {
+   "n": 1375,
+   "dogru": 731,
+   "yuzde": 53.16
+  },
+  "alt_disi": null,
+  "tur_alt": {
+   "Artwork": 55.0,
+   "Book": 67.0,
+   "Place of worship": 64.0,
+   "Person": 46.2,
+   "Movie": 45.5,
+   "TV series": 33.8,
+   "Fictional entity": 63.0,
+   "Food": 59.0,
+   "Landmark": 65.2,
+   "Musical work": 50.0
+  }
+ },
+ "opus-5.5": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 658,
+   "yuzde": 47.85
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 640,
+   "yuzde": 46.55
+  },
+  "tam_test": {
+   "n": 1375,
+   "dogru": 658,
+   "yuzde": 47.85
+  },
+  "alt_disi": null,
+  "tur_alt": {
+   "Artwork": 49.4,
+   "Book": 55.9,
+   "Place of worship": 63.5,
+   "Person": 38.6,
+   "Movie": 34.1,
+   "TV series": 22.1,
+   "Fictional entity": 66.0,
+   "Food": 60.3,
+   "Landmark": 66.7,
+   "Musical work": 43.8
+  }
+ },
+ "qwen3.5-27b-fp8": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 439,
+   "yuzde": 31.93
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 422,
+   "yuzde": 30.69
+  },
+  "tam_test": {
+   "n": 4473,
+   "dogru": 1644,
+   "yuzde": 36.75
+  },
+  "alt_disi": {
+   "n": 3098,
+   "dogru": 1205,
+   "yuzde": 38.9
+  },
+  "tur_alt": {
+   "Artwork": 31.1,
+   "Book": 34.8,
+   "Place of worship": 46.8,
+   "Person": 18.6,
+   "Movie": 18.2,
+   "TV series": 17.6,
+   "Fictional entity": 40.0,
+   "Food": 50.0,
+   "Landmark": 43.5,
+   "Musical work": 45.8
+  }
+ },
+ "qwen3.8-27b-fp8": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 443,
+   "yuzde": 32.22
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 423,
+   "yuzde": 30.76
+  },
+  "tam_test": {
+   "n": 4473,
+   "dogru": 1650,
+   "yuzde": 36.89
+  },
+  "alt_disi": {
+   "n": 3098,
+   "dogru": 1207,
+   "yuzde": 38.96
+  },
+  "tur_alt": {
+   "Artwork": 29.6,
+   "Book": 32.2,
+   "Place of worship": 48.6,
+   "Person": 21.9,
+   "Movie": 17.0,
+   "TV series": 11.8,
+   "Fictional entity": 45.0,
+   "Food": 53.8,
+   "Landmark": 47.8,
+   "Musical work": 45.8
+  }
+ },
+ "translategemma-27b-q4": {
+  "alt_1375": {
+   "n": 1375,
+   "dogru": 396,
+   "yuzde": 28.8
+  },
+  "alt_1375_kati": {
+   "n": 1375,
+   "dogru": 364,
+   "yuzde": 26.47
+  },
+  "tam_test": {
+   "n": 4473,
+   "dogru": 1548,
+   "yuzde": 34.61
+  },
+  "alt_disi": {
+   "n": 3098,
+   "dogru": 1152,
+   "yuzde": 37.19
+  },
+  "tur_alt": {
+   "Artwork": 19.5,
+   "Book": 21.6,
+   "Place of worship": 46.8,
+   "Person": 23.8,
+   "Movie": 9.7,
+   "TV series": 10.3,
+   "Fictional entity": 49.0,
+   "Food": 56.4,
+   "Landmark": 49.3,
+   "Musical work": 35.4
+  }
+ }
+}

@@ -1,0 +1,47 @@
+# Yerel model sunucuları (NVIDIA GPU + Docker + NVIDIA Container Toolkit). Testler Windows 11 + WSL2 Ubuntu 22.04
+# üzerinde, 24 GB ekran kartıyla koşuldu. Modeller ~/modeller altında beklenir (WSL'de Windows diski /mnt/c yavaştır).
+#
+# llama.cpp (BİLGE, Gemma, TranslateGemma, Qwen; hepsi aynı ortam):
+#   MODEL=bilge-ceviri-Q4_K_M.gguf PORT=8082 docker compose -f sunucu/docker-compose.yml up -d llama
+# transformers + NF4 (Kumru 2B gibi llama.cpp'nin açamadığı modeller):
+#   MODEL_KLASORU=kumru-2b PORT=8084 docker compose -f sunucu/docker-compose.yml up -d --build bilge-tf
+#
+# Aynı anda tek büyük model: 24 GB VRAM'e 27B Q4 + bağlam ancak sığar. Q8_0 (28,7 GB) sığmaz; EK_ARGS="-ngl auto"
+# ile bir kısmı CPU'da koşar (yavaş). Ek llama-server parametreleri EK_ARGS ile verilir, ör.:
+#   EK_ARGS="-c 8192 --parallel 4"    (çeviri testlerinde kullanılan ayar)
+#   EK_ARGS="--n-cpu-moe 8"           (MoE modelde uzman katmanlarının bir kısmını CPU'ya taşı)
+
+services:
+  llama:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    container_name: llama-${PORT:-8082}
+    ports: ["${PORT:-8082}:8080"]
+    volumes: ["${HOME}/modeller:/modeller:ro"]
+    command: >
+      -m /modeller/${MODEL}
+      --host 0.0.0.0 --port 8080
+      -ngl 999 -c 8192 --parallel 1
+      --jinja
+      --alias bilge
+      ${EK_ARGS:-}
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: all, capabilities: [gpu]}]
+    restart: unless-stopped
+
+  bilge-tf:
+    build: .
+    container_name: bilge-tf-${PORT:-8082}
+    ports: ["${PORT:-8082}:8082"]
+    environment:
+      MODEL_YOLU: /modeller/${MODEL_KLASORU}
+      DORT_BIT: "1"
+      MODEL_ADI: bilge
+      PORT: "8082"
+    volumes: ["${HOME}/modeller:/modeller:ro"]
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: all, capabilities: [gpu]}]
+    restart: unless-stopped

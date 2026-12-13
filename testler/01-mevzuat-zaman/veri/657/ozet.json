@@ -1,0 +1,43 @@
+{
+  "kanun": "657",
+  "ad": "DEVLET MEMURLARI KANUNU",
+  "madde": 398,
+  "surum": 815,
+  "olay": 1469,
+  "degismis_madde": 266,
+  "tum_surumleri_dogrulanmis_degismis_madde": 19,
+  "dogrulanmis_ardisik_cifti_olan_madde": 38,
+  "dogrulama_dagilimi": {
+    "OtomatikKabul": 354,
+    "KaynakMetni": 359,
+    "DogrulandiCapraz": 39,
+    "DogrulandiKapaliDevre": 49,
+    "IncelemeBekliyor": 14
+  },
+  "gecmis_surum_dogrulama": {
+    "OtomatikKabul": 354,
+    "DogrulandiCapraz": 39,
+    "DogrulandiKapaliDevre": 10,
+    "IncelemeBekliyor": 14
+  },
+  "olay_turu": {
+    "Diger": 456,
+    "Degisik": 212,
+    "AynenKabul": 24,
+    "IbareDegisikligi": 159,
+    "Mulga": 134,
+    "DegistirilerekKabul": 12,
+    "Ek": 174,
+    "IbareEkleme": 197,
+    "IbareCikarma": 41,
+    "YenidenDuzenleme": 13,
+    "Iptal": 38,
+    "BaslikDegisikligi": 9
+  },
+  "olay_dogrulama": {
+    "IncelemeBekliyor": 479,
+    "KaynakIciTutarli": 789,
+    "OtomatikKabul": 201
+  },
+  "yururlugu_belirsiz_olay": 95
+}

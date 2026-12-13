@@ -1,0 +1,33 @@
+{
+  "A_aday": 136,
+  "A_red": {
+    "uretici_uygun_degil": 23
+  },
+  "B_657_red": {
+    "tur": 527,
+    "eksik_kunye": 117,
+    "ayni_yil_birden_fazla": 278,
+    "olay_dogrulama": 115,
+    "madde_no_bicimi": 1
+  },
+  "B_5237_red": {
+    "ayni_yil_birden_fazla": 183,
+    "tur": 48,
+    "olay_dogrulama": 1,
+    "madde_no_bicimi": 1
+  },
+  "C_657_red": {},
+  "C_5237_red": {},
+  "aile_sayisi": {
+    "A": 110,
+    "B": 40,
+    "C": 30,
+    "D": 20,
+    "E": 20
+  },
+  "kanun_sayisi": {
+    "657": 92,
+    "5237": 128
+  },
+  "toplam": 220
+}

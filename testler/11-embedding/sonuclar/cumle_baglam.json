@@ -1,0 +1,98 @@
+{
+ "bilge-embedding-1b": [
+  {
+   "en": "I drink rose hip tea every winter.",
+   "dogru": 0.714,
+   "kelimesi_kelimesine": 0.788
+  },
+  {
+   "en": "He scored with a stunning bicycle kick.",
+   "dogru": 0.642,
+   "kelimesi_kelimesine": 0.864
+  },
+  {
+   "en": "Grandma made rice pudding for dessert.",
+   "dogru": 0.67,
+   "kelimesi_kelimesine": 0.751
+  },
+  {
+   "en": "Messi is the GOAT, no debate.",
+   "dogru": 0.813,
+   "kelimesi_kelimesine": 0.878
+  },
+  {
+   "en": "We watched The Lord of the Rings again.",
+   "dogru": 0.882,
+   "kelimesi_kelimesine": 0.767
+  },
+  {
+   "en": "It's raining cats and dogs outside.",
+   "dogru": 0.757,
+   "kelimesi_kelimesine": 0.85
+  }
+ ],
+ "multilingual-e5-large-instruct": [
+  {
+   "en": "I drink rose hip tea every winter.",
+   "dogru": 0.933,
+   "kelimesi_kelimesine": 0.933
+  },
+  {
+   "en": "He scored with a stunning bicycle kick.",
+   "dogru": 0.875,
+   "kelimesi_kelimesine": 0.918
+  },
+  {
+   "en": "Grandma made rice pudding for dessert.",
+   "dogru": 0.874,
+   "kelimesi_kelimesine": 0.867
+  },
+  {
+   "en": "Messi is the GOAT, no debate.",
+   "dogru": 0.922,
+   "kelimesi_kelimesine": 0.894
+  },
+  {
+   "en": "We watched The Lord of the Rings again.",
+   "dogru": 0.918,
+   "kelimesi_kelimesine": 0.91
+  },
+  {
+   "en": "It's raining cats and dogs outside.",
+   "dogru": 0.86,
+   "kelimesi_kelimesine": 0.943
+  }
+ ],
+ "qwen3-embedding-4b": [
+  {
+   "en": "I drink rose hip tea every winter.",
+   "dogru": 0.903,
+   "kelimesi_kelimesine": 0.899
+  },
+  {
+   "en": "He scored with a stunning bicycle kick.",
+   "dogru": 0.915,
+   "kelimesi_kelimesine": 0.937
+  },
+  {
+   "en": "Grandma made rice pudding for dessert.",
+   "dogru": 0.835,
+   "kelimesi_kelimesine": 0.853
+  },
+  {
+   "en": "Messi is the GOAT, no debate.",
+   "dogru": 0.941,
+   "kelimesi_kelimesine": 0.905
+  },
+  {
+   "en": "We watched The Lord of the Rings again.",
+   "dogru": 0.947,
+   "kelimesi_kelimesine": 0.904
+  },
+  {
+   "en": "It's raining cats and dogs outside.",
+   "dogru": 0.896,
+   "kelimesi_kelimesine": 0.904
+  }
+ ]
+}

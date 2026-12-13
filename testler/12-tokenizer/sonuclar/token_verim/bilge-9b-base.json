@@ -1,0 +1,82 @@
+{
+ "ad": "bilge-9b-base",
+ "metinler": {
+  "gundelik_tr": {
+   "token": 89,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 1.369
+  },
+  "gundelik_en": {
+   "token": 121,
+   "kelime": 108,
+   "karakter": 557,
+   "token_kelime": 1.12
+  },
+  "resmi_tr": {
+   "token": 98,
+   "kelime": 78,
+   "karakter": 613,
+   "token_kelime": 1.256
+  },
+  "resmi_en": {
+   "token": 130,
+   "kelime": 113,
+   "karakter": 663,
+   "token_kelime": 1.15
+  },
+  "mevzuat_tr": {
+   "token": 93,
+   "kelime": 76,
+   "karakter": 545,
+   "token_kelime": 1.224
+  },
+  "konusma_tr": {
+   "token": 111,
+   "kelime": 74,
+   "karakter": 494,
+   "token_kelime": 1.5
+  },
+  "asciilestirilmis_tr": {
+   "token": 121,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 1.862
+  }
+ },
+ "kelimeler": {
+  "Çekoslovakyalılaştıramadıklarımızdan": [
+   "Çek",
+   "oslov",
+   "ak",
+   "yal",
+   "ılaştır",
+   "amadık",
+   "larımızdan"
+  ],
+  "değerlendirilememektedir": [
+   "değer",
+   "lendir",
+   "ilem",
+   "emektedir"
+  ],
+  "gerçekleştirilecek": [
+   "gerçek",
+   "leştir",
+   "ilecek"
+  ],
+  "yapabileceklerimizden": [
+   "yap",
+   "abilecek",
+   "lerimizden"
+  ],
+  "Müdürlüğünüze": [
+   "Müdür",
+   "lüğ",
+   "ünüze"
+  ]
+ },
+ "tr_token_kelime": 1.334,
+ "en_token_kelime": 1.136,
+ "tr_en_orani": 0.745
+}

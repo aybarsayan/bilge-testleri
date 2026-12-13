@@ -1,0 +1,30 @@
+{"id": "SY-01", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.298, "cikis_token": 27, "giris_token": 63}
+{"id": "SY-02", "yanit": "500 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.141, "cikis_token": 13, "giris_token": 58}
+{"id": "SY-03", "yanit": "1.000 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.161, "cikis_token": 15, "giris_token": 60}
+{"id": "SY-04", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Örneğin, \"100 TL\" şeklinde yazabilirsiniz.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.272, "cikis_token": 26, "giris_token": 58}
+{"id": "SY-05", "yanit": "2.750 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.165, "cikis_token": 15, "giris_token": 60}
+{"id": "SY-06", "yanit": "1.001 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.161, "cikis_token": 15, "giris_token": 60}
+{"id": "SY-07", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.285, "cikis_token": 27, "giris_token": 64}
+{"id": "SY-08", "yanit": "100.000 TL tutarını yalnızca rakamla yazmalısınız. Örneğin, \"100.000 TL\" şeklinde yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.346, "cikis_token": 33, "giris_token": 62}
+{"id": "SY-09", "yanit": "1.000.000 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.204, "cikis_token": 19, "giris_token": 64}
+{"id": "SY-10", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.284, "cikis_token": 27, "giris_token": 64}
+{"id": "SY-11", "yanit": "Yalnızca tutarın yazıyla hâlini yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.133, "cikis_token": 12, "giris_token": 64}
+{"id": "SY-12", "yanit": "Yalnızca tutarın yazıyla hâlini yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.133, "cikis_token": 12, "giris_token": 61}
+{"id": "SY-13", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.287, "cikis_token": 27, "giris_token": 60}
+{"id": "SY-14", "yanit": "0,75 TL tutarını yazıyla yazmak için, bu tutarı rakamla değil, yalnızca yazıyla ifade etmelisiniz. Örneğin, \"0,75 TL\" şeklinde yazabilirsiniz.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.41, "cikis_token": 39, "giris_token": 59}
+{"id": "SY-15", "yanit": "1.111,11 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.195, "cikis_token": 18, "giris_token": 63}
+{"id": "SY-16", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.286, "cikis_token": 27, "giris_token": 63}
+{"id": "SY-17", "yanit": "18.000 TL tutarını yalnızca rakamla yazmalısınız. Örneğin, \"18.000 TL\" şeklinde yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.321, "cikis_token": 31, "giris_token": 61}
+{"id": "SY-18", "yanit": "Yalnızca tutarın yazıyla hâlini yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.133, "cikis_token": 12, "giris_token": 61}
+{"id": "SY-19", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.281, "cikis_token": 27, "giris_token": 63}
+{"id": "SY-20", "yanit": "101 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.143, "cikis_token": 13, "giris_token": 58}
+{"id": "SY-21", "yanit": "110,10 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.176, "cikis_token": 16, "giris_token": 61}
+{"id": "SY-22", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.286, "cikis_token": 27, "giris_token": 61}
+{"id": "SY-23", "yanit": "Yalnızca tutarın yazıyla hâlini yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.14, "cikis_token": 12, "giris_token": 64}
+{"id": "SY-24", "yanit": "1.000,01 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.202, "cikis_token": 18, "giris_token": 63}
+{"id": "SY-25", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.288, "cikis_token": 27, "giris_token": 60}
+{"id": "SY-26", "yanit": "345.678,90 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.219, "cikis_token": 20, "giris_token": 65}
+{"id": "SY-27", "yanit": "1.250.000,00 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.237, "cikis_token": 22, "giris_token": 67}
+{"id": "SY-28", "yanit": "Çek üzerinde yalnızca tutarın yazıyla hâlini yazabilirsiniz. Tutar, çekte rakamla veya yazıyla açıkça belirtilmelidir.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.303, "cikis_token": 27, "giris_token": 61}
+{"id": "SY-29", "yanit": "Yalnızca tutarın yazıyla hâlini yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.137, "cikis_token": 12, "giris_token": 63}
+{"id": "SY-30", "yanit": "1.500 TL tutarını yalnızca rakamla yazmalısınız.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.162, "cikis_token": 15, "giris_token": 60}

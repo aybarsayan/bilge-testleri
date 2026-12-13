@@ -1,0 +1,50 @@
+{"id": "EK-YER-01", "tur": "yer_adi", "cumle": "Yarın sabah ____ gidiyorum.", "kelime": "Kars", "ek": "yönelme", "hedef": "Kars'a"}
+{"id": "EK-YER-02", "tur": "yer_adi", "cumle": "Kardeşim üç yıldır ____ oturuyor.", "kelime": "Ankara", "ek": "bulunma", "hedef": "Ankara'da"}
+{"id": "EK-YER-03", "tur": "yer_adi", "cumle": "Geçen hafta ____ merkezini gezdik.", "kelime": "Iğdır", "ek": "ilgi", "hedef": "Iğdır'ın"}
+{"id": "EK-YER-04", "tur": "yer_adi", "cumle": "Uçağımız ____ saat sekizde kalkıyor.", "kelime": "İzmir", "ek": "ayrılma", "hedef": "İzmir'den"}
+{"id": "EK-YER-05", "tur": "yer_adi", "cumle": "Annemler bayramda ____ gidecek.", "kelime": "Muş", "ek": "yönelme", "hedef": "Muş'a"}
+{"id": "EK-YER-06", "tur": "yer_adi", "cumle": "Bu çay ____ yamaçlarında yetişiyor.", "kelime": "Rize", "ek": "ilgi", "hedef": "Rize'nin"}
+{"id": "EK-YER-07", "tur": "yer_adi", "cumle": "Toplantı bu yıl ____ yapılacak.", "kelime": "Van", "ek": "bulunma", "hedef": "Van'da"}
+{"id": "EK-YER-08", "tur": "yer_adi", "cumle": "Tatilde ____ gitmeyi düşünüyoruz.", "kelime": "Sinop", "ek": "yönelme", "hedef": "Sinop'a"}
+{"id": "EK-YER-09", "tur": "yer_adi", "cumle": "Misafirlerimiz ____ yola çıktı.", "kelime": "Bitlis", "ek": "ayrılma", "hedef": "Bitlis'ten"}
+{"id": "EK-YER-10", "tur": "yer_adi", "cumle": "Hiç ____ gördün mü?", "kelime": "Ağrı", "ek": "belirtme", "hedef": "Ağrı'yı"}
+{"id": "EK-YER-11", "tur": "yer_adi", "cumle": "Yarın öğlen ____ varmış oluruz.", "kelime": "Tokat", "ek": "yönelme", "hedef": "Tokat'a"}
+{"id": "EK-YER-12", "tur": "yer_adi", "cumle": "Kışın ____ soğuğu meşhurdur.", "kelime": "Erzurum", "ek": "ilgi", "hedef": "Erzurum'un"}
+{"id": "EK-YER-13", "tur": "yer_adi", "cumle": "Hafta sonu ____ kamp yapacağız.", "kelime": "Bolu", "ek": "bulunma", "hedef": "Bolu'da"}
+{"id": "EK-YER-14", "tur": "yer_adi", "cumle": "Kuzenim ____ dün akşam geldi.", "kelime": "Kayseri", "ek": "ayrılma", "hedef": "Kayseri'den"}
+{"id": "EK-YER-15", "tur": "yer_adi", "cumle": "Kargoyu ____ gönderdik.", "kelime": "Trabzon", "ek": "yönelme", "hedef": "Trabzon'a"}
+{"id": "EK-YER-16", "tur": "yer_adi", "cumle": "Dayım ____ öğretmenlik yapıyor.", "kelime": "Çorum", "ek": "bulunma", "hedef": "Çorum'da"}
+{"id": "EK-YER-17", "tur": "yer_adi", "cumle": "Okul gezisinde ____ tarihi evlerini gördük.", "kelime": "Amasya", "ek": "ilgi", "hedef": "Amasya'nın"}
+{"id": "EK-YER-18", "tur": "yer_adi", "cumle": "Otobüs ____ gece yarısı kalkıyor.", "kelime": "Afyonkarahisar", "ek": "ayrılma", "hedef": "Afyonkarahisar'dan"}
+{"id": "EK-YER-19", "tur": "yer_adi", "cumle": "Yeni şubemiz için ____ taşınıyoruz.", "kelime": "Eskişehir", "ek": "yönelme", "hedef": "Eskişehir'e"}
+{"id": "EK-YER-20", "tur": "yer_adi", "cumle": "Ablam tayini çıkınca ____ yerleşti.", "kelime": "Uşak", "ek": "yönelme", "hedef": "Uşak'a"}
+{"id": "EK-KIS-21", "tur": "kisaltma", "cumle": "Bu yazıyı ____ gelen cevaba göre hazırladık.", "kelime": "TBMM", "ek": "ayrılma", "hedef": "TBMM'den"}
+{"id": "EK-KIS-22", "tur": "kisaltma", "cumle": "Faturadaki ____ ayrıca hesapladın mı?", "kelime": "KDV", "ek": "belirtme", "hedef": "KDV'yi"}
+{"id": "EK-KIS-23", "tur": "kisaltma", "cumle": "Bu mektubu öğleden sonra ____ götürürüm.", "kelime": "PTT", "ek": "yönelme", "hedef": "PTT'ye"}
+{"id": "EK-KIS-24", "tur": "kisaltma", "cumle": "İşe giriş bildirgesini ____ gönderdik.", "kelime": "SGK", "ek": "yönelme", "hedef": "SGK'ye", "kabul": ["SGK'ya"]}
+{"id": "EK-KIS-25", "tur": "kisaltma", "cumle": "Haberde ____ zirvesinden söz ediliyordu.", "kelime": "NATO", "ek": "ilgi", "hedef": "NATO'nun"}
+{"id": "EK-KIS-26", "tur": "kisaltma", "cumle": "Akşam ____ buluşalım mı?", "kelime": "AVM", "ek": "bulunma", "hedef": "AVM'de"}
+{"id": "EK-KIS-27", "tur": "kisaltma", "cumle": "Kuzenim geçen ay ____ döndü.", "kelime": "ABD", "ek": "ayrılma", "hedef": "ABD'den"}
+{"id": "EK-KIS-28", "tur": "kisaltma", "cumle": "Bilet için ____ internet sitesine baktım.", "kelime": "THY", "ek": "ilgi", "hedef": "THY'nin"}
+{"id": "EK-KIS-29", "tur": "kisaltma", "cumle": "Konut başvurusunu ____ yaptık.", "kelime": "TOKİ", "ek": "yönelme", "hedef": "TOKİ'ye"}
+{"id": "EK-KIS-30", "tur": "kisaltma", "cumle": "Haberlerde ____ yeni kararı konuşuluyor.", "kelime": "AB", "ek": "ilgi", "hedef": "AB'nin"}
+{"id": "EK-KIS-31", "tur": "kisaltma", "cumle": "İş bulmak için ____ kayıt oldum.", "kelime": "İŞKUR", "ek": "yönelme", "hedef": "İŞKUR'a", "kabul": ["İşkur'a"]}
+{"id": "EK-KIS-32", "tur": "kisaltma", "cumle": "Oğlum ____ mühendislik okuyor.", "kelime": "ODTÜ", "ek": "bulunma", "hedef": "ODTÜ'de"}
+{"id": "EK-KIS-33", "tur": "kisaltma", "cumle": "Toplantıda ____ son raporu tartışıldı.", "kelime": "BM", "ek": "ilgi", "hedef": "BM'nin"}
+{"id": "EK-KIS-34", "tur": "kisaltma", "cumle": "Kalan 500 ____ yarın hesabına yatırırım.", "kelime": "TL", "ek": "belirtme", "hedef": "TL'yi"}
+{"id": "EK-SAY-35", "tur": "sayi", "cumle": "Toplantıyı saat ____ erteledik.", "kelime": "3", "ek": "yönelme", "hedef": "3'e"}
+{"id": "EK-SAY-36", "tur": "sayi", "cumle": "Servis her gün saat ____ kalkıyor.", "kelime": "5", "ek": "bulunma", "hedef": "5'te"}
+{"id": "EK-SAY-37", "tur": "sayi", "cumle": "Mağaza akşam ____ sonra kapalı.", "kelime": "6", "ek": "ayrılma", "hedef": "6'dan"}
+{"id": "EK-SAY-38", "tur": "sayi", "cumle": "Randevunu saat ____ aldım.", "kelime": "9", "ek": "yönelme", "hedef": "9'a"}
+{"id": "EK-SAY-39", "tur": "sayi", "cumle": "Ders sabah ____ başlıyor.", "kelime": "10", "ek": "bulunma", "hedef": "10'da"}
+{"id": "EK-SAY-40", "tur": "sayi", "cumle": "Şirketin ____ bütçesi henüz onaylanmadı.", "kelime": "2026", "ek": "ilgi", "hedef": "2026'nın"}
+{"id": "EK-SAY-41", "tur": "sayi", "cumle": "Kampanyada yüzde ____ varan indirim var.", "kelime": "40", "ek": "yönelme", "hedef": "40'a"}
+{"id": "EK-SAY-42", "tur": "sayi", "cumle": "Toplantıya ____ fazla kişi katıldı.", "kelime": "100", "ek": "ayrılma", "hedef": "100'den"}
+{"id": "EK-SAY-43", "tur": "sayi", "cumle": "Toplantı saat ____ kadar sürecek.", "kelime": "7", "ek": "yönelme", "hedef": "7'ye"}
+{"id": "EK-SAY-44", "tur": "sayi", "cumle": "Gece saat ____ hâlâ çalışıyordu.", "kelime": "1", "ek": "bulunma", "hedef": "1'de"}
+{"id": "EK-YAB-45", "tur": "yabanci_ad", "cumle": "Gelecek ay iş için ____ gideceğim.", "kelime": "Bordeaux", "ek": "yönelme", "hedef": "Bordeaux'ya"}
+{"id": "EK-YAB-46", "tur": "yabanci_ad", "cumle": "Lisede ____ oyunlarını okumuştuk.", "kelime": "Shakespeare", "ek": "ilgi", "hedef": "Shakespeare'in"}
+{"id": "EK-YAB-47", "tur": "yabanci_ad", "cumle": "Kardeşim iki yıldır ____ yaşıyor.", "kelime": "New York", "ek": "bulunma", "hedef": "New York'ta"}
+{"id": "EK-YAB-48", "tur": "yabanci_ad", "cumle": "Bu yaz fuar için ____ gideceğiz.", "kelime": "Chicago", "ek": "yönelme", "hedef": "Chicago'ya"}
+{"id": "EK-YAB-49", "tur": "yabanci_ad", "cumle": "Uçağımız ____ gece kalkacak.", "kelime": "Toulouse", "ek": "ayrılma", "hedef": "Toulouse'dan"}
+{"id": "EK-YAB-50", "tur": "yabanci_ad", "cumle": "Balayı için ____ gitmek istiyorlar.", "kelime": "Paris", "ek": "yönelme", "hedef": "Paris'e"}

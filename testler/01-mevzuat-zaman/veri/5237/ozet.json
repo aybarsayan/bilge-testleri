@@ -1,0 +1,45 @@
+{
+  "kanun": "5237",
+  "ad": "TÜRK CEZA KANUNU",
+  "madde": 350,
+  "surum": 879,
+  "olay": 337,
+  "degismis_madde": 346,
+  "tum_surumleri_dogrulanmis_degismis_madde": 305,
+  "dogrulanmis_ardisik_cifti_olan_madde": 321,
+  "dogrulama_dagilimi": {
+    "DogrulandiKapaliDevre": 620,
+    "KaynakMetni": 93,
+    "DogrulandiCapraz": 133,
+    "OtomatikKabul": 28,
+    "IncelemeBekliyor": 4,
+    "KaynakIciTutarli": 1
+  },
+  "gecmis_surum_dogrulama": {
+    "DogrulandiKapaliDevre": 310,
+    "KaynakMetni": 54,
+    "DogrulandiCapraz": 133,
+    "OtomatikKabul": 28,
+    "IncelemeBekliyor": 3,
+    "KaynakIciTutarli": 1
+  },
+  "olay_turu": {
+    "Mulga": 16,
+    "IbareDegisikligi": 98,
+    "Degisik": 61,
+    "Ek": 78,
+    "Teselsul": 3,
+    "Diger": 18,
+    "IbareCikarma": 8,
+    "IbareEkleme": 24,
+    "Iptal": 15,
+    "BaslikDegisikligi": 10,
+    "YenidenDuzenleme": 4,
+    "AynenKabul": 2
+  },
+  "olay_dogrulama": {
+    "KaynakIciTutarli": 316,
+    "IncelemeBekliyor": 21
+  },
+  "yururlugu_belirsiz_olay": 2
+}

@@ -1,0 +1,27 @@
+{
+ "belebele": {
+  "n": 897,
+  "dogruluk": 86.73
+ },
+ "turkishmmlu": {
+  "n": 900,
+  "dogruluk": 69.0,
+  "konular": {
+   "Biology": 71.0,
+   "Chemistry": 62.0,
+   "Geography": 81.0,
+   "History": 73.0,
+   "Mathematics": 36.0,
+   "Philosophy": 92.0,
+   "Physics": 70.0,
+   "Religion and Ethics": 82.0,
+   "Turkish Language and Literature": 54.0
+  }
+ },
+ "atasozu": {
+  "n": 97,
+  "dogruluk": 87.63
+ },
+ "bpb_mevzuat": 0.657,
+ "bpb_genel_tr": 0.5831
+}

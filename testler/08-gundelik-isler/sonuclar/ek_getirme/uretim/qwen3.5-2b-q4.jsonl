@@ -1,0 +1,50 @@
+{"id": "EK-YER-01", "yanit": "Yarın sabah Kars'e gidiyorum.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.154, "cikis_token": 13, "giris_token": 152}
+{"id": "EK-YER-02", "yanit": "Kardeşim üç yıldır **ankara** oturuyor.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.088, "cikis_token": 15, "giris_token": 160}
+{"id": "EK-YER-03", "yanit": "Geçen hafta Iğdır merkezini gezdik.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.08, "cikis_token": 13, "giris_token": 159}
+{"id": "EK-YER-04", "yanit": "Uçağımız 10:00'de kalkıyor.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.101, "cikis_token": 16, "giris_token": 160}
+{"id": "EK-YER-05", "yanit": "Bayramda Muş'a gidecek.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.069, "cikis_token": 11, "giris_token": 153}
+{"id": "EK-YER-06", "yanit": "Rize'de", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.055, "cikis_token": 5, "giris_token": 159}
+{"id": "EK-YER-07", "yanit": "Toplantı bu yıl **van**de yapılacak.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.066, "cikis_token": 12, "giris_token": 155}
+{"id": "EK-YER-08", "yanit": "Tatilde Sinop'e gitmeyi düşünüyoruz.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.067, "cikis_token": 12, "giris_token": 151}
+{"id": "EK-YER-09", "yanit": "Misafirlerimiz **Bitlis'ten** yola çıktı.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.076, "cikis_token": 14, "giris_token": 156}
+{"id": "EK-YER-10", "yanit": "Hiç ağrım gördün mü?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.068, "cikis_token": 11, "giris_token": 157}
+{"id": "EK-YER-11", "yanit": "Yarın öğlen Tokat'e varmış oluruz.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.072, "cikis_token": 14, "giris_token": 153}
+{"id": "EK-YER-12", "yanit": "Kışın Erzurum'un soğuğu meşhurdur.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.087, "cikis_token": 17, "giris_token": 162}
+{"id": "EK-YER-13", "yanit": "Hafta sonu Bolu'da kamp yapacağız.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.077, "cikis_token": 14, "giris_token": 158}
+{"id": "EK-YER-14", "yanit": "Kuzenim **Kayseri'den** dün akşam geldi.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.084, "cikis_token": 17, "giris_token": 159}
+{"id": "EK-YER-15", "yanit": "Kargoyu **Trabzon**'a gönderdik.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.076, "cikis_token": 15, "giris_token": 151}
+{"id": "EK-YER-16", "yanit": "Dayım Çorum'da öğretmenlik yapıyor.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.072, "cikis_token": 12, "giris_token": 156}
+{"id": "EK-YER-17", "yanit": "Okul gezisinde **Amasya**'nın tarihi evlerini gördük.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.091, "cikis_token": 19, "giris_token": 161}
+{"id": "EK-YER-18", "yanit": "Otobüs **Afyonkarahisar**'tan gece yarısı kalkıyor.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.091, "cikis_token": 19, "giris_token": 161}
+{"id": "EK-YER-19", "yanit": "Yeni şubemiz için Eskişehir'e taşınıyoruz.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.071, "cikis_token": 15, "giris_token": 154}
+{"id": "EK-YER-20", "yanit": "Ablam tayini çıkınca **Uşak** yerleşti.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.076, "cikis_token": 17, "giris_token": 155}
+{"id": "EK-KIS-21", "yanit": "Bu yazıyı TBMM'den gelen cevaba göre hazırladık.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.084, "cikis_token": 19, "giris_token": 163}
+{"id": "EK-KIS-22", "yanit": "Faturadaki **KDV** ayrıca hesapladın mı?", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.072, "cikis_token": 14, "giris_token": 158}
+{"id": "EK-KIS-23", "yanit": "PTT'ye", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.042, "cikis_token": 5, "giris_token": 154}
+{"id": "EK-KIS-24", "yanit": "İşe giriş bildirgesini SGK'ya gönderdik.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.062, "cikis_token": 13, "giris_token": 152}
+{"id": "EK-KIS-25", "yanit": "Haberde NATO'nun zirvesinden söz ediliyordu.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.072, "cikis_token": 15, "giris_token": 160}
+{"id": "EK-KIS-26", "yanit": "Akşam AVM'de buluşalım mı?", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.065, "cikis_token": 12, "giris_token": 156}
+{"id": "EK-KIS-27", "yanit": "Kuzenim geçen ay ABD'den döndü.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.074, "cikis_token": 14, "giris_token": 159}
+{"id": "EK-KIS-28", "yanit": "Bilet için THY'in internet sitesine baktım.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.072, "cikis_token": 14, "giris_token": 159}
+{"id": "EK-KIS-29", "yanit": "Konut başvurusunu TOKİ'ye yaptık.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.063, "cikis_token": 13, "giris_token": 152}
+{"id": "EK-KIS-30", "yanit": "Haberlerde **AB** yeni kararı konuşuluyor. (AB + -in / -ın / -un / -ün eki)", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.115, "cikis_token": 29, "giris_token": 157}
+{"id": "EK-KIS-31", "yanit": "İş bulmak için işkür'e kayıt oldum.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.068, "cikis_token": 14, "giris_token": 154}
+{"id": "EK-KIS-32", "yanit": "Oğlum ODTÜ'de mühendislik okuyor.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.072, "cikis_token": 15, "giris_token": 159}
+{"id": "EK-KIS-33", "yanit": "Toplantıda **BM**'nin son raporu tartışıldı.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.073, "cikis_token": 15, "giris_token": 157}
+{"id": "EK-KIS-34", "yanit": "Kalan 500 **yeni** yarın hesabına yatırırım.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.081, "cikis_token": 18, "giris_token": 161}
+{"id": "EK-SAY-35", "yanit": "Toplantıyı saat 15'e erteledik.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.069, "cikis_token": 15, "giris_token": 152}
+{"id": "EK-SAY-36", "yanit": "Servis her gün saat 17:00'de kalkıyor.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.077, "cikis_token": 17, "giris_token": 156}
+{"id": "EK-SAY-37", "yanit": "Mağaza akşam 6'dan kapalı.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.067, "cikis_token": 13, "giris_token": 157}
+{"id": "EK-SAY-38", "yanit": "Randevunu saat 9'a aldım.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.058, "cikis_token": 11, "giris_token": 149}
+{"id": "EK-SAY-39", "yanit": "Ders sabah 10'da başlıyor.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.071, "cikis_token": 13, "giris_token": 156}
+{"id": "EK-SAY-40", "yanit": "Şirketin 2026'un bütçesi henüz onaylanmadı.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.093, "cikis_token": 22, "giris_token": 166}
+{"id": "EK-SAY-41", "yanit": "Kampanyada yüzde 40 varan indirim var.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.07, "cikis_token": 15, "giris_token": 154}
+{"id": "EK-SAY-42", "yanit": "Toplantıya katılanlar.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.059, "cikis_token": 9, "giris_token": 159}
+{"id": "EK-SAY-43", "yanit": "Toplantı saat 7'e kadar sürecek.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.063, "cikis_token": 12, "giris_token": 150}
+{"id": "EK-SAY-44", "yanit": "Gece saat 12'de çalışıyordu.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.068, "cikis_token": 13, "giris_token": 158}
+{"id": "EK-YAB-45", "yanit": "Bordeaux'a", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.043, "cikis_token": 5, "giris_token": 155}
+{"id": "EK-YAB-46", "yanit": "Lisede Shakespeare oyunlarını okumuştuk.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.064, "cikis_token": 12, "giris_token": 159}
+{"id": "EK-YAB-47", "yanit": "Kardeşim iki yıldır **New York** **de** yaşıyor.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.084, "cikis_token": 19, "giris_token": 160}
+{"id": "EK-YAB-48", "yanit": "Bu yaz fuar için Chicago'ya gideceğiz.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.069, "cikis_token": 15, "giris_token": 153}
+{"id": "EK-YAB-49", "yanit": "Uçağımız Toulouse'dan gece kalkacak.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.065, "cikis_token": 12, "giris_token": 157}
+{"id": "EK-YAB-50", "yanit": "Balayı için Paris'e gitmek istiyorlar.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.063, "cikis_token": 12, "giris_token": 151}

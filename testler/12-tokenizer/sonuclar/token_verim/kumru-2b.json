@@ -1,0 +1,84 @@
+{
+ "ad": "kumru-2b",
+ "metinler": {
+  "gundelik_tr": {
+   "token": 107,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 1.646
+  },
+  "gundelik_en": {
+   "token": 179,
+   "kelime": 108,
+   "karakter": 557,
+   "token_kelime": 1.657
+  },
+  "resmi_tr": {
+   "token": 110,
+   "kelime": 78,
+   "karakter": 613,
+   "token_kelime": 1.41
+  },
+  "resmi_en": {
+   "token": 203,
+   "kelime": 113,
+   "karakter": 663,
+   "token_kelime": 1.796
+  },
+  "mevzuat_tr": {
+   "token": 97,
+   "kelime": 76,
+   "karakter": 545,
+   "token_kelime": 1.276
+  },
+  "konusma_tr": {
+   "token": 126,
+   "kelime": 74,
+   "karakter": 494,
+   "token_kelime": 1.703
+  },
+  "asciilestirilmis_tr": {
+   "token": 138,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 2.123
+  }
+ },
+ "kelimeler": {
+  "Çekoslovakyalılaştıramadıklarımızdan": [
+   "Çek",
+   "os",
+   "lo",
+   "vak",
+   "yalı",
+   "laştır",
+   "ama",
+   "dık",
+   "larımız",
+   "dan"
+  ],
+  "değerlendirilememektedir": [
+   "değerlendiril",
+   "ememektedir"
+  ],
+  "gerçekleştirilecek": [
+   "gerçekleştiril",
+   "ecek"
+  ],
+  "yapabileceklerimizden": [
+   "yapabil",
+   "ecek",
+   "lerimiz",
+   "den"
+  ],
+  "Müdürlüğünüze": [
+   "Müdür",
+   "lüğ",
+   "ünüz",
+   "e"
+  ]
+ },
+ "tr_token_kelime": 1.502,
+ "en_token_kelime": 1.729,
+ "tr_en_orani": 0.568
+}

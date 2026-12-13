@@ -1,0 +1,560 @@
+{
+ "qwen3.5": {
+  "sozluk": 248320,
+  "kelime_benzeri": 208215,
+  "latin": 116983,
+  "ozel_harf": 645,
+  "ozel_harf_pay_latin": 0.55,
+  "genis_harf_pay_latin": 1.83,
+  "tr_kelime": 1106,
+  "tr_kelime_pay_latin": 0.95,
+  "birlestirme": 247587,
+  "ilk1000_ozel_pay": 0.0,
+  "ilk5000_ozel_pay": 0.0,
+  "ilk20000_ozel_pay": 0.01,
+  "simge_sira": {
+   " bir": {
+    "sira": 14548,
+    "yuzdelik": 5.88
+   },
+   " ve": {
+    "sira": 4787,
+    "yuzdelik": 1.93
+   },
+   " için": {
+    "sira": 31814,
+    "yuzdelik": 12.85
+   },
+   "ları": {
+    "sira": 44053,
+    "yuzdelik": 17.79
+   },
+   "leri": {
+    "sira": 44959,
+    "yuzdelik": 18.16
+   },
+   "ğı": {
+    "sira": 41601,
+    "yuzdelik": 16.8
+   },
+   "ğ": {
+    "sira": 10433,
+    "yuzdelik": 4.21
+   },
+   "ı": {
+    "sira": 3393,
+    "yuzdelik": 1.37
+   },
+   "ş": {
+    "sira": 6740,
+    "yuzdelik": 2.72
+   },
+   " değil": {
+    "sira": 177357,
+    "yuzdelik": 71.63
+   },
+   " olarak": {
+    "sira": 47960,
+    "yuzdelik": 19.37
+   },
+   " the": {
+    "sira": 23,
+    "yuzdelik": 0.01
+   },
+   " and": {
+    "sira": 65,
+    "yuzdelik": 0.03
+   },
+   "ing": {
+    "sira": 30,
+    "yuzdelik": 0.01
+   },
+   " der": {
+    "sira": 2351,
+    "yuzdelik": 0.95
+   },
+   " und": {
+    "sira": 1706,
+    "yuzdelik": 0.69
+   },
+   " de": {
+    "sira": 145,
+    "yuzdelik": 0.06
+   },
+   " la": {
+    "sira": 891,
+    "yuzdelik": 0.36
+   }
+  },
+  "ortusme": {
+   "bilge-9b-base": 19.4,
+   "chatgpt-o200k": 43.1,
+   "gemma3": 37.7,
+   "kumru-2b": 2.7,
+   "qwen3.8": 100.0
+  }
+ },
+ "qwen3.8": {
+  "sozluk": 248320,
+  "kelime_benzeri": 208215,
+  "latin": 116983,
+  "ozel_harf": 645,
+  "ozel_harf_pay_latin": 0.55,
+  "genis_harf_pay_latin": 1.83,
+  "tr_kelime": 1106,
+  "tr_kelime_pay_latin": 0.95,
+  "birlestirme": 247587,
+  "ilk1000_ozel_pay": 0.0,
+  "ilk5000_ozel_pay": 0.0,
+  "ilk20000_ozel_pay": 0.01,
+  "simge_sira": {
+   " bir": {
+    "sira": 14548,
+    "yuzdelik": 5.88
+   },
+   " ve": {
+    "sira": 4787,
+    "yuzdelik": 1.93
+   },
+   " için": {
+    "sira": 31814,
+    "yuzdelik": 12.85
+   },
+   "ları": {
+    "sira": 44053,
+    "yuzdelik": 17.79
+   },
+   "leri": {
+    "sira": 44959,
+    "yuzdelik": 18.16
+   },
+   "ğı": {
+    "sira": 41601,
+    "yuzdelik": 16.8
+   },
+   "ğ": {
+    "sira": 10433,
+    "yuzdelik": 4.21
+   },
+   "ı": {
+    "sira": 3393,
+    "yuzdelik": 1.37
+   },
+   "ş": {
+    "sira": 6740,
+    "yuzdelik": 2.72
+   },
+   " değil": {
+    "sira": 177357,
+    "yuzdelik": 71.63
+   },
+   " olarak": {
+    "sira": 47960,
+    "yuzdelik": 19.37
+   },
+   " the": {
+    "sira": 23,
+    "yuzdelik": 0.01
+   },
+   " and": {
+    "sira": 65,
+    "yuzdelik": 0.03
+   },
+   "ing": {
+    "sira": 30,
+    "yuzdelik": 0.01
+   },
+   " der": {
+    "sira": 2351,
+    "yuzdelik": 0.95
+   },
+   " und": {
+    "sira": 1706,
+    "yuzdelik": 0.69
+   },
+   " de": {
+    "sira": 145,
+    "yuzdelik": 0.06
+   },
+   " la": {
+    "sira": 891,
+    "yuzdelik": 0.36
+   }
+  },
+  "ortusme": {
+   "bilge-9b-base": 19.4,
+   "chatgpt-o200k": 43.1,
+   "gemma3": 37.7,
+   "kumru-2b": 2.7,
+   "qwen3.5": 100.0
+  }
+ },
+ "kumru-2b": {
+  "sozluk": 50176,
+  "kelime_benzeri": 40965,
+  "latin": 40951,
+  "ozel_harf": 12322,
+  "ozel_harf_pay_latin": 30.09,
+  "genis_harf_pay_latin": 42.36,
+  "tr_kelime": 10389,
+  "tr_kelime_pay_latin": 25.37,
+  "birlestirme": 49658,
+  "ilk1000_ozel_pay": 23.21,
+  "ilk5000_ozel_pay": 25.7,
+  "ilk20000_ozel_pay": 28.48,
+  "simge_sira": {
+   " bir": {
+    "sira": 1068,
+    "yuzdelik": 2.15
+   },
+   " ve": {
+    "sira": 1706,
+    "yuzdelik": 3.44
+   },
+   " için": {
+    "sira": 7249,
+    "yuzdelik": 14.6
+   },
+   "ları": {
+    "sira": 529,
+    "yuzdelik": 1.07
+   },
+   "leri": {
+    "sira": 647,
+    "yuzdelik": 1.3
+   },
+   "ğı": {
+    "sira": 18915,
+    "yuzdelik": 38.09
+   },
+   "ğ": {
+    "sira": 11,
+    "yuzdelik": 0.02
+   },
+   "ı": {
+    "sira": 0,
+    "yuzdelik": 0.0
+   },
+   "ş": {
+    "sira": 5,
+    "yuzdelik": 0.01
+   },
+   " değil": {
+    "sira": 3138,
+    "yuzdelik": 6.32
+   },
+   " olarak": {
+    "sira": 4828,
+    "yuzdelik": 9.72
+   },
+   " the": {
+    "sira": 10696,
+    "yuzdelik": 21.54
+   },
+   " and": {
+    "sira": 1924,
+    "yuzdelik": 3.87
+   },
+   "ing": {
+    "sira": 791,
+    "yuzdelik": 1.59
+   },
+   " der": {
+    "sira": 1311,
+    "yuzdelik": 2.64
+   },
+   " und": null,
+   " de": {
+    "sira": 667,
+    "yuzdelik": 1.34
+   },
+   " la": {
+    "sira": 6145,
+    "yuzdelik": 12.37
+   }
+  },
+  "ortusme": {
+   "bilge-9b-base": 8.6,
+   "chatgpt-o200k": 3.3,
+   "gemma3": 2.9,
+   "qwen3.5": 2.7,
+   "qwen3.8": 2.7
+  }
+ },
+ "chatgpt-o200k": {
+  "sozluk": 199998,
+  "kelime_benzeri": 154611,
+  "latin": 116946,
+  "ozel_harf": 612,
+  "ozel_harf_pay_latin": 0.52,
+  "genis_harf_pay_latin": 1.78,
+  "tr_kelime": 1426,
+  "tr_kelime_pay_latin": 1.22,
+  "birlestirme": 199742,
+  "ilk1000_ozel_pay": 0.0,
+  "ilk5000_ozel_pay": 0.03,
+  "ilk20000_ozel_pay": 0.16,
+  "simge_sira": {
+   " bir": {
+    "sira": 3486,
+    "yuzdelik": 1.75
+   },
+   " ve": {
+    "sira": 1487,
+    "yuzdelik": 0.74
+   },
+   " için": {
+    "sira": 14725,
+    "yuzdelik": 7.37
+   },
+   "ları": {
+    "sira": 13263,
+    "yuzdelik": 6.64
+   },
+   "leri": {
+    "sira": 13130,
+    "yuzdelik": 6.57
+   },
+   "ğı": {
+    "sira": 12908,
+    "yuzdelik": 6.46
+   },
+   "ğ": {
+    "sira": 1422,
+    "yuzdelik": 0.71
+   },
+   "ı": {
+    "sira": 356,
+    "yuzdelik": 0.18
+   },
+   "ş": {
+    "sira": 725,
+    "yuzdelik": 0.36
+   },
+   " değil": {
+    "sira": 62634,
+    "yuzdelik": 31.36
+   },
+   " olarak": {
+    "sira": 21973,
+    "yuzdelik": 11.0
+   },
+   " the": {
+    "sira": 34,
+    "yuzdelik": 0.02
+   },
+   " and": {
+    "sira": 70,
+    "yuzdelik": 0.04
+   },
+   "ing": {
+    "sira": 33,
+    "yuzdelik": 0.02
+   },
+   " der": {
+    "sira": 971,
+    "yuzdelik": 0.49
+   },
+   " und": {
+    "sira": 588,
+    "yuzdelik": 0.29
+   },
+   " de": {
+    "sira": 78,
+    "yuzdelik": 0.04
+   },
+   " la": {
+    "sira": 301,
+    "yuzdelik": 0.15
+   }
+  },
+  "ortusme": {
+   "bilge-9b-base": 24.3,
+   "gemma3": 39.7,
+   "kumru-2b": 3.3,
+   "qwen3.5": 43.1,
+   "qwen3.8": 43.1
+  }
+ },
+ "gemma3": {
+  "sozluk": 262144,
+  "kelime_benzeri": 194629,
+  "latin": 150495,
+  "ozel_harf": 848,
+  "ozel_harf_pay_latin": 0.56,
+  "genis_harf_pay_latin": 1.43,
+  "tr_kelime": 1427,
+  "tr_kelime_pay_latin": 0.95,
+  "birlestirme": 242917,
+  "ilk1000_ozel_pay": 0.0,
+  "ilk5000_ozel_pay": 0.0,
+  "ilk20000_ozel_pay": 0.14,
+  "simge_sira": {
+   " bir": {
+    "sira": 9656,
+    "yuzdelik": 3.98
+   },
+   " ve": {
+    "sira": 1143,
+    "yuzdelik": 0.47
+   },
+   " için": {
+    "sira": 19364,
+    "yuzdelik": 7.97
+   },
+   "ları": {
+    "sira": 19529,
+    "yuzdelik": 8.04
+   },
+   "leri": {
+    "sira": 20606,
+    "yuzdelik": 8.48
+   },
+   "ğı": {
+    "sira": 18117,
+    "yuzdelik": 7.46
+   },
+   "ğ": null,
+   "ı": null,
+   "ş": null,
+   " değil": {
+    "sira": 59168,
+    "yuzdelik": 24.36
+   },
+   " olarak": {
+    "sira": 24769,
+    "yuzdelik": 10.2
+   },
+   " the": {
+    "sira": 268,
+    "yuzdelik": 0.11
+   },
+   " and": {
+    "sira": 294,
+    "yuzdelik": 0.12
+   },
+   "ing": {
+    "sira": 284,
+    "yuzdelik": 0.12
+   },
+   " der": {
+    "sira": 7730,
+    "yuzdelik": 3.18
+   },
+   " und": {
+    "sira": 703,
+    "yuzdelik": 0.29
+   },
+   " de": {
+    "sira": 331,
+    "yuzdelik": 0.14
+   },
+   " la": {
+    "sira": 521,
+    "yuzdelik": 0.21
+   }
+  },
+  "ortusme": {
+   "bilge-9b-base": 20.5,
+   "chatgpt-o200k": 39.7,
+   "kumru-2b": 2.9,
+   "qwen3.5": 37.7,
+   "qwen3.8": 37.7
+  }
+ },
+ "bilge-9b-base": {
+  "sozluk": 144000,
+  "kelime_benzeri": 128088,
+  "latin": 127038,
+  "ozel_harf": 23186,
+  "ozel_harf_pay_latin": 18.25,
+  "genis_harf_pay_latin": 24.79,
+  "tr_kelime": 12167,
+  "tr_kelime_pay_latin": 9.58,
+  "birlestirme": 143488,
+  "ilk1000_ozel_pay": 9.62,
+  "ilk5000_ozel_pay": 10.88,
+  "ilk20000_ozel_pay": 13.17,
+  "simge_sira": {
+   " bir": {
+    "sira": 104,
+    "yuzdelik": 0.07
+   },
+   " ve": {
+    "sira": 83,
+    "yuzdelik": 0.06
+   },
+   " için": {
+    "sira": 289,
+    "yuzdelik": 0.2
+   },
+   "ları": {
+    "sira": 245,
+    "yuzdelik": 0.17
+   },
+   "leri": {
+    "sira": 270,
+    "yuzdelik": 0.19
+   },
+   "ğı": {
+    "sira": 58062,
+    "yuzdelik": 40.46
+   },
+   "ğ": {
+    "sira": 37,
+    "yuzdelik": 0.03
+   },
+   "ı": {
+    "sira": 0,
+    "yuzdelik": 0.0
+   },
+   "ş": {
+    "sira": 24,
+    "yuzdelik": 0.02
+   },
+   " değil": {
+    "sira": 1216,
+    "yuzdelik": 0.85
+   },
+   " olarak": {
+    "sira": 373,
+    "yuzdelik": 0.26
+   },
+   " the": {
+    "sira": 20,
+    "yuzdelik": 0.01
+   },
+   " and": {
+    "sira": 59,
+    "yuzdelik": 0.04
+   },
+   "ing": {
+    "sira": 51,
+    "yuzdelik": 0.04
+   },
+   " der": {
+    "sira": 1223,
+    "yuzdelik": 0.85
+   },
+   " und": {
+    "sira": 780,
+    "yuzdelik": 0.54
+   },
+   " de": {
+    "sira": 118,
+    "yuzdelik": 0.08
+   },
+   " la": {
+    "sira": 3149,
+    "yuzdelik": 2.19
+   }
+  },
+  "ortusme": {
+   "chatgpt-o200k": 24.3,
+   "gemma3": 20.5,
+   "kumru-2b": 8.6,
+   "qwen3.5": 19.4,
+   "qwen3.8": 19.4
+  }
+ }
+}

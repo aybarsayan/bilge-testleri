@@ -1,0 +1,25 @@
+# Sırlar
+.env
+.env.*
+!.env.example
+# Önbellek ve ara dosyalar
+.onbellek/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_onbellek/
+testler/12-tokenizer/sonuclar/sozlukler/
+# Model ağırlıkları ve büyük dosyalar
+*.gguf
+*.safetensors
+*.bin
+modeller/
+# Lisansı doğrulanmamış üçüncü taraf veri (veri/INDIR.md ile indirilir)
+testler/02-ea-mt-ozel-ad/veri/*.jsonl
+testler/07-osmanlica/veri/*.csv
+testler/07-osmanlica/veri/sorular.json
+testler/10-base-9b/veri/*
+!testler/10-base-9b/veri/INDIR.md
+testler/11-embedding/veri/*
+!testler/11-embedding/veri/INDIR.md

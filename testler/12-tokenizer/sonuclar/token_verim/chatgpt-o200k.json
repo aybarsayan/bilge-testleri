@@ -1,0 +1,100 @@
+{
+ "ad": "chatgpt-o200k",
+ "metinler": {
+  "gundelik_tr": {
+   "token": 145,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 2.231
+  },
+  "gundelik_en": {
+   "token": 118,
+   "kelime": 108,
+   "karakter": 557,
+   "token_kelime": 1.093
+  },
+  "resmi_tr": {
+   "token": 161,
+   "kelime": 78,
+   "karakter": 613,
+   "token_kelime": 2.064
+  },
+  "resmi_en": {
+   "token": 130,
+   "kelime": 113,
+   "karakter": 663,
+   "token_kelime": 1.15
+  },
+  "mevzuat_tr": {
+   "token": 153,
+   "kelime": 76,
+   "karakter": 545,
+   "token_kelime": 2.013
+  },
+  "konusma_tr": {
+   "token": 159,
+   "kelime": 74,
+   "karakter": 494,
+   "token_kelime": 2.149
+  },
+  "asciilestirilmis_tr": {
+   "token": 158,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 2.431
+  }
+ },
+ "kelimeler": {
+  "Çekoslovakyalılaştıramadıklarımızdan": [
+   "Ç",
+   "ek",
+   "os",
+   "lov",
+   "ak",
+   "yal",
+   "ı",
+   "la",
+   "şt",
+   "ı",
+   "ram",
+   "ad",
+   "ık",
+   "larımız",
+   "dan"
+  ],
+  "değerlendirilememektedir": [
+   "de",
+   "ğ",
+   "erl",
+   "endir",
+   "ile",
+   "mem",
+   "ektedir"
+  ],
+  "gerçekleştirilecek": [
+   "ger",
+   "çek",
+   "le",
+   "ştir",
+   "ilecek"
+  ],
+  "yapabileceklerimizden": [
+   "y",
+   "ap",
+   "abilecek",
+   "ler",
+   "imiz",
+   "den"
+  ],
+  "Müdürlüğünüze": [
+   "M",
+   "üd",
+   "ürlüğ",
+   "ünü",
+   "ze"
+  ]
+ },
+ "tr_token_kelime": 2.109,
+ "en_token_kelime": 1.122,
+ "tr_en_orani": 1.234
+}

@@ -1,0 +1,95 @@
+{
+ "ad": "bilge-ceviri-27b",
+ "metinler": {
+  "gundelik_tr": {
+   "token": 138,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 2.123
+  },
+  "gundelik_en": {
+   "token": 125,
+   "kelime": 108,
+   "karakter": 557,
+   "token_kelime": 1.157
+  },
+  "resmi_tr": {
+   "token": 157,
+   "kelime": 78,
+   "karakter": 613,
+   "token_kelime": 2.013
+  },
+  "resmi_en": {
+   "token": 139,
+   "kelime": 113,
+   "karakter": 663,
+   "token_kelime": 1.23
+  },
+  "mevzuat_tr": {
+   "token": 145,
+   "kelime": 76,
+   "karakter": 545,
+   "token_kelime": 1.908
+  },
+  "konusma_tr": {
+   "token": 151,
+   "kelime": 74,
+   "karakter": 494,
+   "token_kelime": 2.041
+  },
+  "asciilestirilmis_tr": {
+   "token": 151,
+   "kelime": 65,
+   "karakter": 523,
+   "token_kelime": 2.323
+  }
+ },
+ "kelimeler": {
+  "Çekoslovakyalılaştıramadıklarımızdan": [
+   "Ç",
+   "ek",
+   "os",
+   "lov",
+   "aky",
+   "alı",
+   "laşt",
+   "ı",
+   "ram",
+   "ad",
+   "ık",
+   "larımız",
+   "dan"
+  ],
+  "değerlendirilememektedir": [
+   "de",
+   "ğer",
+   "lendir",
+   "ile",
+   "mem",
+   "ektedir"
+  ],
+  "gerçekleştirilecek": [
+   "ger",
+   "çek",
+   "leştir",
+   "ilecek"
+  ],
+  "yapabileceklerimizden": [
+   "yap",
+   "abilecek",
+   "lerimiz",
+   "den"
+  ],
+  "Müdürlüğünüze": [
+   "M",
+   "üd",
+   "ür",
+   "lüğ",
+   "ünü",
+   "ze"
+  ]
+ },
+ "tr_token_kelime": 2.017,
+ "en_token_kelime": 1.195,
+ "tr_en_orani": 1.117
+}

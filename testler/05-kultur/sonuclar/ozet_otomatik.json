@@ -1,0 +1,306 @@
+{
+ "bilge-ceviri-27b-q4": {
+  "A": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 1,
+   "yarim": 1
+  },
+  "B": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 7,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 9,
+   "yanlis": 0,
+   "hakeme": 6,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ },
+ "opus-5.5": {
+  "A": {
+   "dogru": 12,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "B": {
+   "dogru": 8,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 8,
+   "yanlis": 0,
+   "hakeme": 1,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 1,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ },
+ "gemini-3.8-flash": {
+  "A": {
+   "dogru": 12,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "B": {
+   "dogru": 12,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 9,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 12,
+   "yanlis": 1,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 4,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  }
+ },
+ "gemma3-27b-q4": {
+  "A": {
+   "dogru": 10,
+   "yanlis": 1,
+   "hakeme": 1,
+   "yarim": 0
+  },
+  "B": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 8,
+   "yanlis": 1,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 7,
+   "yanlis": 1,
+   "hakeme": 7,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ },
+ "gpt-6.2-sol": {
+  "A": {
+   "dogru": 12,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "B": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 8,
+   "yanlis": 0,
+   "hakeme": 1,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 9,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ },
+ "qwen3.5-27b-fp8": {
+  "A": {
+   "dogru": 9,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 1
+  },
+  "B": {
+   "dogru": 12,
+   "yanlis": 0,
+   "hakeme": 0,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 7,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 4,
+   "yanlis": 3,
+   "hakeme": 8,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ },
+ "qwen3.8-27b-fp8": {
+  "A": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "B": {
+   "dogru": 11,
+   "yanlis": 0,
+   "hakeme": 1,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 8,
+   "yanlis": 0,
+   "hakeme": 1,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 8,
+   "yanlis": 0,
+   "hakeme": 7,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ },
+ "translategemma-27b-q4": {
+  "A": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "B": {
+   "dogru": 10,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "C": {
+   "dogru": 7,
+   "yanlis": 0,
+   "hakeme": 2,
+   "yarim": 0
+  },
+  "D": {
+   "dogru": 8,
+   "yanlis": 0,
+   "hakeme": 7,
+   "yarim": 0
+  },
+  "E": {
+   "dogru": 3,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  },
+  "F": {
+   "dogru": 6,
+   "yanlis": 0,
+   "hakeme": 3,
+   "yarim": 0
+  }
+ }
+}

@@ -1,0 +1,60 @@
+{"id": "IM-01", "kural": "de_da_baglac", "girdi": "Bende yarın toplantıya katılacağım.", "hedef": "Ben de yarın toplantıya katılacağım.", "hatasiz": false}
+{"id": "IM-02", "kural": "de_da_baglac", "girdi": "Raporu hazırladım, sunumuda bitirdim.", "hedef": "Raporu hazırladım, sunumu da bitirdim.", "hatasiz": false}
+{"id": "IM-03", "kural": "de_da_baglac", "girdi": "Annemi aradım, babamıda bilgilendirdim.", "hedef": "Annemi aradım, babamı da bilgilendirdim.", "hatasiz": false}
+{"id": "IM-04", "kural": "de_da_baglac", "girdi": "Hem çay hemde kahve içebilirsiniz.", "hedef": "Hem çay hem de kahve içebilirsiniz.", "hatasiz": false}
+{"id": "IM-05", "kural": "de_da_baglac", "girdi": "Sende mi bu akşam nöbetçisin?", "hedef": "Sen de mi bu akşam nöbetçisin?", "hatasiz": false}
+{"id": "IM-06", "kural": "de_da_baglac", "girdi": "Kardeşimde bizimle tatile gelecek.", "hedef": "Kardeşim de bizimle tatile gelecek.", "hatasiz": false}
+{"id": "IM-07", "kural": "de_da_baglac", "girdi": "Toplantı uzadı, öğle yemeğinide kaçırdık.", "hedef": "Toplantı uzadı, öğle yemeğini de kaçırdık.", "hatasiz": false}
+{"id": "IM-08", "kural": "de_da_baglac", "girdi": "Ben çok yoruldum, arkadaşlarımda yoruldu.", "hedef": "Ben çok yoruldum, arkadaşlarım da yoruldu.", "hatasiz": false}
+{"id": "IM-09", "kural": "de_da_ek", "girdi": "Çocuklar bahçe de top oynuyor.", "hedef": "Çocuklar bahçede top oynuyor.", "hatasiz": false}
+{"id": "IM-10", "kural": "de_da_ek", "girdi": "Annem şu an mutfak ta yemek yapıyor.", "hedef": "Annem şu an mutfakta yemek yapıyor.", "hatasiz": false}
+{"id": "IM-11", "kural": "de_da_ek", "girdi": "Toplantı saat üç te başlayacak.", "hedef": "Toplantı saat üçte başlayacak.", "hatasiz": false}
+{"id": "IM-12", "kural": "ki_baglac", "girdi": "O kadar yorgundumki hemen uyudum.", "hedef": "O kadar yorgundum ki hemen uyudum.", "hatasiz": false}
+{"id": "IM-13", "kural": "ki_baglac", "girdi": "Duydumki yeni bir müdür atanacakmış.", "hedef": "Duydum ki yeni bir müdür atanacakmış.", "hatasiz": false}
+{"id": "IM-14", "kural": "ki_baglac", "girdi": "Öyle bir yağmur yağdıki yollar göle döndü.", "hedef": "Öyle bir yağmur yağdı ki yollar göle döndü.", "hatasiz": false}
+{"id": "IM-15", "kural": "ki_baglac", "girdi": "Biliyorsunki bu iş kolay değil.", "hedef": "Biliyorsun ki bu iş kolay değil.", "hatasiz": false}
+{"id": "IM-16", "kural": "ki_baglac", "girdi": "Durum şöyleki elimizde yeterli bütçe yok.", "hedef": "Durum şöyle ki elimizde yeterli bütçe yok.", "hatasiz": false}
+{"id": "IM-17", "kural": "ki_ek", "girdi": "Masada ki dosyaları arşive kaldırdım.", "hedef": "Masadaki dosyaları arşive kaldırdım.", "hatasiz": false}
+{"id": "IM-18", "kural": "ki_ek", "girdi": "Yarın ki toplantıya ben de katılacağım.", "hedef": "Yarınki toplantıya ben de katılacağım.", "hatasiz": false}
+{"id": "IM-19", "kural": "ki_ek", "girdi": "Bizim ki daha yeni bir model.", "hedef": "Bizimki daha yeni bir model.", "hatasiz": false}
+{"id": "IM-20", "kural": "ki_ek", "girdi": "Dolapta ki ilaçların son kullanma tarihine baktın mı?", "hedef": "Dolaptaki ilaçların son kullanma tarihine baktın mı?", "hatasiz": false}
+{"id": "IM-21", "kural": "mi_soru", "girdi": "Yarın toplantı varmı?", "hedef": "Yarın toplantı var mı?", "hatasiz": false}
+{"id": "IM-22", "kural": "mi_soru", "girdi": "Raporu bitirdinmi?", "hedef": "Raporu bitirdin mi?", "hatasiz": false}
+{"id": "IM-23", "kural": "mi_soru", "girdi": "Bu akşam bize geliyormusun?", "hedef": "Bu akşam bize geliyor musun?", "hatasiz": false}
+{"id": "IM-24", "kural": "mi_soru", "girdi": "Kapıyı kilitledinizmi?", "hedef": "Kapıyı kilitlediniz mi?", "hatasiz": false}
+{"id": "IM-25", "kural": "mi_soru", "girdi": "Öğle yemeğine çıktınızmı?", "hedef": "Öğle yemeğine çıktınız mı?", "hatasiz": false}
+{"id": "IM-26", "kural": "mi_soru", "girdi": "Faturayı ödedinmi, yoksa ben mi ödeyeyim?", "hedef": "Faturayı ödedin mi, yoksa ben mi ödeyeyim?", "hatasiz": false}
+{"id": "IM-27", "kural": "mi_soru", "girdi": "Toplantı saat üçtemiydi?", "hedef": "Toplantı saat üçte miydi?", "hatasiz": false}
+{"id": "IM-28", "kural": "kesme_ozel_isim", "girdi": "Gelecek hafta Ankaraya gideceğim.", "hedef": "Gelecek hafta Ankara'ya gideceğim.", "hatasiz": false}
+{"id": "IM-29", "kural": "kesme_ozel_isim", "girdi": "Bu dosyayı Selinin masasına bırak.", "hedef": "Bu dosyayı Selin'in masasına bırak.", "hatasiz": false}
+{"id": "IM-30", "kural": "kesme_ozel_isim", "girdi": "Türkiyenin en kalabalık şehri İstanbuldur.", "hedef": "Türkiye'nin en kalabalık şehri İstanbul'dur.", "hatasiz": false}
+{"id": "IM-31", "kural": "kesme_ozel_isim", "girdi": "Mehmete söyle, akşam bizi arasın.", "hedef": "Mehmet'e söyle, akşam bizi arasın.", "hatasiz": false}
+{"id": "IM-32", "kural": "kesme_ozel_isim", "girdi": "Bayramda İzmire, babaannemin yanına gidiyoruz.", "hedef": "Bayramda İzmir'e, babaannemin yanına gidiyoruz.", "hatasiz": false}
+{"id": "IM-33", "kural": "kesme_ozel_isim", "girdi": "Kerem'in kardeşi Antalyada çalışıyor.", "hedef": "Kerem'in kardeşi Antalya'da çalışıyor.", "hatasiz": false}
+{"id": "IM-34", "kural": "kesme_ozel_isim", "girdi": "Toplantıyı Zeynepin odasında yapalım.", "hedef": "Toplantıyı Zeynep'in odasında yapalım.", "hatasiz": false}
+{"id": "IM-35", "kural": "yaygin_hata", "girdi": "Herkez toplantı salonuna gelsin.", "hedef": "Herkes toplantı salonuna gelsin.", "hatasiz": false}
+{"id": "IM-36", "kural": "yaygin_hata", "girdi": "Bu akşam evde yanlız kalacağım, sende gelsene.", "hedef": "Bu akşam evde yalnız kalacağım, sen de gelsene.", "hatasiz": false}
+{"id": "IM-37", "kural": "yaygin_hata", "girdi": "Sana birşey sormak istiyorum, müsaitmisin?", "hedef": "Sana bir şey sormak istiyorum, müsait misin?", "hatasiz": false}
+{"id": "IM-38", "kural": "yaygin_hata", "girdi": "Dün akşamdan beri hiçbirşey yemedim.", "hedef": "Dün akşamdan beri hiçbir şey yemedim.", "hatasiz": false}
+{"id": "IM-39", "kural": "yaygin_hata", "girdi": "Herşey yolunda, merak etme.", "hedef": "Her şey yolunda, merak etme.", "hatasiz": false}
+{"id": "IM-40", "kural": "yaygin_hata", "girdi": "Bu cevap yalnış, tekrar kontrol et.", "hedef": "Bu cevap yanlış, tekrar kontrol et.", "hatasiz": false}
+{"id": "IM-41", "kural": "yaygin_hata", "girdi": "Yarın yada öbür gün Ankaraya uğrarım.", "hedef": "Yarın ya da öbür gün Ankara'ya uğrarım.", "hatasiz": false}
+{"id": "IM-42", "kural": "yaygin_hata", "girdi": "Faturanın orjinalini muhasebeye teslim ettim.", "hedef": "Faturanın orijinalini muhasebeye teslim ettim.", "hatasiz": false}
+{"id": "IM-43", "kural": "yaygin_hata", "girdi": "Bu sabah spor salonunda antreman yaptım.", "hedef": "Bu sabah spor salonunda antrenman yaptım.", "hatasiz": false}
+{"id": "IM-44", "kural": "yaygin_hata", "girdi": "Arabanın egzos borusu delinmiş.", "hedef": "Arabanın egzoz borusu delinmiş.", "hatasiz": false}
+{"id": "IM-45", "kural": "yaygin_hata", "girdi": "Kullanım klavuzunu kutunun içinde bulabilirsin.", "hedef": "Kullanım kılavuzunu kutunun içinde bulabilirsin.", "hatasiz": false}
+{"id": "IM-46", "kural": "yaygin_hata", "girdi": "Bu konuda bir çok başvuru aldık.", "hedef": "Bu konuda birçok başvuru aldık.", "hatasiz": false}
+{"id": "IM-47", "kural": "buyuk_harf", "girdi": "yarın sabah erkenden yola çıkacağız.", "hedef": "Yarın sabah erkenden yola çıkacağız.", "hatasiz": false}
+{"id": "IM-48", "kural": "buyuk_harf", "girdi": "Hafta sonu ankara'ya gidiyoruz.", "hedef": "Hafta sonu Ankara'ya gidiyoruz.", "hatasiz": false}
+{"id": "IM-49", "kural": "buyuk_harf", "girdi": "Oğlum ingilizce dersinden yüksek not aldı.", "hedef": "Oğlum İngilizce dersinden yüksek not aldı.", "hatasiz": false}
+{"id": "IM-50", "kural": "buyuk_harf", "girdi": "Bu yaz ailece karadeniz'e gideceğiz.", "hedef": "Bu yaz ailece Karadeniz'e gideceğiz.", "hatasiz": false}
+{"id": "IM-H01", "kural": "hatasiz", "girdi": "Bende senin kitabın kaldı, yarın getiririm.", "hedef": "Bende senin kitabın kaldı, yarın getiririm.", "hatasiz": true}
+{"id": "IM-H02", "kural": "hatasiz", "girdi": "Akşamki maçı izledin mi?", "hedef": "Akşamki maçı izledin mi?", "hatasiz": true}
+{"id": "IM-H03", "kural": "hatasiz", "girdi": "Ben de seninle gelmek istiyorum.", "hedef": "Ben de seninle gelmek istiyorum.", "hatasiz": true}
+{"id": "IM-H04", "kural": "hatasiz", "girdi": "Kahvemi içtikten sonra işe başlayacağım.", "hedef": "Kahvemi içtikten sonra işe başlayacağım.", "hatasiz": true}
+{"id": "IM-H05", "kural": "hatasiz", "girdi": "Toplantı yarın saat onda başlayacak.", "hedef": "Toplantı yarın saat onda başlayacak.", "hatasiz": true}
+{"id": "IM-H06", "kural": "hatasiz", "girdi": "Mademki geldin, biraz otur.", "hedef": "Mademki geldin, biraz otur.", "hatasiz": true}
+{"id": "IM-H07", "kural": "hatasiz", "girdi": "Belki de haklısın, bir daha düşüneyim.", "hedef": "Belki de haklısın, bir daha düşüneyim.", "hatasiz": true}
+{"id": "IM-H08", "kural": "hatasiz", "girdi": "Sanki hiçbir şey olmamış gibi davranıyor.", "hedef": "Sanki hiçbir şey olmamış gibi davranıyor.", "hatasiz": true}
+{"id": "IM-H09", "kural": "hatasiz", "girdi": "Ankara'daki şubemize yarın uğrayacağım.", "hedef": "Ankara'daki şubemize yarın uğrayacağım.", "hatasiz": true}
+{"id": "IM-H10", "kural": "hatasiz", "girdi": "Çocuklar da bizimle pikniğe gelecek mi?", "hedef": "Çocuklar da bizimle pikniğe gelecek mi?", "hatasiz": true}

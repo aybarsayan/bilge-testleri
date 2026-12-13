@@ -1,0 +1,37 @@
+{
+ "bilge-ceviri-27b-q4": {
+  "n": 50,
+  "basarili": 50,
+  "chrf_geri": 64.8,
+  "sayilar_korundu_en": 0.98,
+  "sayilar_korundu_geri": 0.98
+ },
+ "gemma3-27b-q4": {
+  "n": 50,
+  "basarili": 50,
+  "chrf_geri": 63.5,
+  "sayilar_korundu_en": 0.98,
+  "sayilar_korundu_geri": 0.96
+ },
+ "qwen3.5-27b-fp8": {
+  "n": 50,
+  "basarili": 50,
+  "chrf_geri": 63.5,
+  "sayilar_korundu_en": 0.96,
+  "sayilar_korundu_geri": 0.96
+ },
+ "qwen3.8-27b-fp8": {
+  "n": 50,
+  "basarili": 50,
+  "chrf_geri": 65.3,
+  "sayilar_korundu_en": 0.92,
+  "sayilar_korundu_geri": 0.92
+ },
+ "translategemma-27b-q4": {
+  "n": 50,
+  "basarili": 50,
+  "chrf_geri": 48.8,
+  "sayilar_korundu_en": 0.88,
+  "sayilar_korundu_geri": 0.86
+ }
+}

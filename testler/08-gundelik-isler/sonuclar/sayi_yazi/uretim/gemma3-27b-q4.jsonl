@@ -1,0 +1,30 @@
+{"id": "SY-01", "yanit": "Bin iki yüz elli Türk Lirası elli kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.579, "cikis_token": 15, "giris_token": 65}
+{"id": "SY-02", "yanit": "Beş yüz Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.367, "cikis_token": 9, "giris_token": 61}
+{"id": "SY-03", "yanit": "Bin Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.311, "cikis_token": 7, "giris_token": 63}
+{"id": "SY-04", "yanit": "Yüz Türk Lirası", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.318, "cikis_token": 7, "giris_token": 60}
+{"id": "SY-05", "yanit": "İki bin yedi yüz elli Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.516, "cikis_token": 14, "giris_token": 63}
+{"id": "SY-06", "yanit": "Bin bir lira.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.294, "cikis_token": 6, "giris_token": 63}
+{"id": "SY-07", "yanit": "On iki bin üç yüz kırk beş lira altmış yedi kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.6, "cikis_token": 17, "giris_token": 66}
+{"id": "SY-08", "yanit": "Yüz bin Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.374, "cikis_token": 9, "giris_token": 65}
+{"id": "SY-09", "yanit": "Bir milyon Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.343, "cikis_token": 8, "giris_token": 67}
+{"id": "SY-10", "yanit": "Bir milyon yüz bin Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.404, "cikis_token": 10, "giris_token": 66}
+{"id": "SY-11", "yanit": "İki milyon beş yüz bin Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.467, "cikis_token": 12, "giris_token": 67}
+{"id": "SY-12", "yanit": "Dokuz yüz doksan dokuz buçuk lira.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.459, "cikis_token": 12, "giris_token": 64}
+{"id": "SY-13", "yanit": "Yetmiş beş lira yirmi beş kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.44, "cikis_token": 11, "giris_token": 62}
+{"id": "SY-14", "yanit": "Yetmiş beş kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.315, "cikis_token": 7, "giris_token": 62}
+{"id": "SY-15", "yanit": "Bin yüz on bir lira on bir kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.434, "cikis_token": 11, "giris_token": 66}
+{"id": "SY-16", "yanit": "Üç bin kırk lira beş kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.449, "cikis_token": 11, "giris_token": 65}
+{"id": "SY-17", "yanit": "Ona göre, 18.000 TL'nin yazılışı:\n\nOnyedi bin sekiz yüz Türk Lirası.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 1.061, "cikis_token": 33, "giris_token": 64}
+{"id": "SY-18", "yanit": "İki yüz elli lira.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.347, "cikis_token": 8, "giris_token": 64}
+{"id": "SY-19", "yanit": "Dört bin yüz Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.406, "cikis_token": 10, "giris_token": 65}
+{"id": "SY-20", "yanit": "Yüz bir lira.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.297, "cikis_token": 6, "giris_token": 61}
+{"id": "SY-21", "yanit": "Yüz on lira on kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.377, "cikis_token": 9, "giris_token": 64}
+{"id": "SY-22", "yanit": "Ona göre, 19.990 TL tutarını yazıyla şu şekilde yazabilirsiniz:\n\n**Ondokuzbin dokuz yüz doksan Türk Lirası**", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 1.293, "cikis_token": 41, "giris_token": 63}
+{"id": "SY-23", "yanit": "Altmış bin beş yüz nokta beşyüz elli Türk Lirası.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.608, "cikis_token": 17, "giris_token": 67}
+{"id": "SY-24", "yanit": "Bin bir kuruş.", "hata": null, "kural": {"basari": 0.0}, "sure_sn": 0.299, "cikis_token": 6, "giris_token": 66}
+{"id": "SY-25", "yanit": "Yedi bin yedi yüz yetmiş yedi Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.568, "cikis_token": 16, "giris_token": 62}
+{"id": "SY-26", "yanit": "Üç yüz kırk beş bin altı yüz yetmiş sekiz lira doksan kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.723, "cikis_token": 21, "giris_token": 68}
+{"id": "SY-27", "yanit": "Bir milyon iki yüz elli bin Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.497, "cikis_token": 13, "giris_token": 70}
+{"id": "SY-28", "yanit": "On bir bin on bir Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.442, "cikis_token": 11, "giris_token": 63}
+{"id": "SY-29", "yanit": "Sekiz bin sekiz lira seksen kuruş.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.461, "cikis_token": 12, "giris_token": 66}
+{"id": "SY-30", "yanit": "Bin beş yüz Türk Lirası.", "hata": null, "kural": {"basari": 1.0}, "sure_sn": 0.378, "cikis_token": 9, "giris_token": 63}
