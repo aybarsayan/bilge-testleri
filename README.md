@@ -1,5 +1,7 @@
 # BİLGE testleri
 
+> 🎥 **Video:** [TÜBİTAK BİLGE'yi Kendi Bilgisayarımda Test Ettim: Türkçe Yapay Zekâ Gerçekten Daha mı İyi?](https://www.youtube.com/watch?v=Eq4Uchj-iC4)
+
 TÜBİTAK'ın yayımladığı BİLGE modellerini ele aldığım videoda anlattığım testlerin hepsi burada: sorular,
 modellerin verdiği cevaplar, puanlama kuralları ve kod. Her sayıyı kendiniz kontrol edebilirsiniz: depodaki
 `dogrula.py` dosyası, model çalıştırmadan, yalnız sonuç dosyalarını okuyarak tablolardaki sayıları yeniden
